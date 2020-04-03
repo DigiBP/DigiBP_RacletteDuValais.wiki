@@ -1,7 +1,8 @@
 The following chapter describes the different processes needed in the Lead Management, starting with the As-Is process, the To-be Process, the chatbot dialog, its decision logic and finalizing with the Face recognition.
 
 # AS-IS Process:
-The As-Is process described below helped us to identify the processes that can be improved and automatized.
+We started modeling the AS-IS process to get a deeper understanding of the main challenges along the process in accordance with clients' needs.
+The AS-IS process described below helped us to identify the processes that can be improved and automatized.
 
 
 # To-BE Process
