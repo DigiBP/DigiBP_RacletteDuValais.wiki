@@ -1,5 +1,3 @@
-Timeline:
-
 After the first session, the project team was built and discussed the potential process to work on. The project team agreed upon the identified process to be automatized. The topic selected was "Lead Management process at AMAG" 
 
 The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and have a deeper knowledge of the company and the process itself.
