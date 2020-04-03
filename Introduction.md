@@ -1,3 +1,6 @@
+# The company 
+AMAG is a Swiss car importer and dealer for Audi, Volkswagen, Skoda, and SEAT cars, founded on January 3, 1945. As an official Swiss dealership, AMAG offers all the models of all the Volkswagen brands.
+
 # Use Case Description  "Lead Management Process"
  
 "Sales and Marketing are responsible for a sequence of activities and events (sometimes called a funnel) that leads customers toward purchases and, hopefully, ongoing relationships" (Kotler, 2006). Marketing activities generate customer awareness, brand awareness, brand consideration, and brand preference. Sales activities include prospecting, defining needs, preparing and presenting proposals, negotiating contracts, and implementing the sale. A lead is generally defined as an explicit purchasing intention expressed by a person interested in a company's products or services (Kotler, 2006).
