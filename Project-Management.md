@@ -2,10 +2,10 @@ The main purpose of this module was to identify the process of a chosen company 
 
 Tasks were followed within Microsoft Teams and assigned to each member. The team agreed that the process owner will be "Matthias Mann" since he was the person who brought the topic and had a deeper knowledge of the company and the process itself. However, all tasks were taken by each team member individually.
 
-
+# Roles
 The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and has a deeper knowledge of the company and the process itself.
 
-#Project Steps
+# Project Steps
 To ensure we are on the right track, coaching sessions were needed. During the coaching sessions, different inputs were given by our supervisor "Maja" and were tremendously helpful to achieve an outstanding outcome of our Lead Management project
 
 As a first step,  an As-Is process of Lead Management was designed. We discussed and defined the variables that are needed for each task. 
