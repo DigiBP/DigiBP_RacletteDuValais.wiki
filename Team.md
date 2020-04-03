@@ -1,3 +1,5 @@
+# The project team:
+
 | Name | Email |
 |---|---|
 |Juan P. Castaneda | juanpablo.castanedamejia@students.fhnw.ch|
