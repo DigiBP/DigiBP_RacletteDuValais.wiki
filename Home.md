@@ -5,3 +5,21 @@ This repository contains a Management lead process from the company AMAG and wil
 * Attila Güler, [attila.gueler@students.fhnw.ch]
 * Matthias Mann, [matthias.mann@students.fhnw.ch]
 
+# Introduction
+# Process Overview
+## As-is process
+## To-be Process
+# Technical Implementations
+## Camunda-Deployment
+### Chatbot
+### Chatbot1
+### Chatbot2
+## Decision Logic
+## Data Flow
+## Automated Customized Email
+## Automated Standardized Email
+# Project Benefits
+# Project Approach
+# Project Team
+# Pitch
+# Links & Credentials
