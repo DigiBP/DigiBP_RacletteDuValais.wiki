@@ -1,1 +1,15 @@
-Timeline
+Timeline:
+
+After the first session, the project team was built and discussed the potential process to work on. The project team agreed upon the identified process to be automatized. The topic selected was "Lead Management process at AMAG" 
+
+The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and have a deeper knowledge of the company and the process itself.
+
+As a first step,  an As-Is process of Lead Management was designed. We discussed and defined the variables that are needed for each task. 
+
+In a second step,  a To-be process was made.
+............
+
+
+To ensure we are on the right track, coaching sessions were needed. During the coaching sessions, different inputs were given by our supervisor "Maja" and were tremendously helpful to achieve an outstanding outcome of our Lead Management project
+
+Finally, everything was integrated and tested. A PowerPoint presentation was made in order to provide an overview of the whole project.
