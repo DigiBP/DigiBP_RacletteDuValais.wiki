@@ -7,19 +7,21 @@
 |Matthias Mann | matthias.mann@students.fhnw.ch|
 
 
-Class Timeline
-20.02 Introduction to the class + **building groups**
-27.02 Digitalization of Businesses Processes + **Agreement of use case**
-05.02 **Hands-on "AS-IS Process"**
-12.03 Decision Modeling class
-26.03 **Hands-on "To-be Process **
-02.04 Microservices & API's + **"DMN"**
-09.04
-16.04
-23.04
-30.04
-07.05
-14.05
-21.05
-28.05
-04.06
+
+| date | description |
+|---|---|
+| 20.02 | Introduction to the class + **building groups** |
+| 27.02 | Digitalization of Businesses Processes + **Agreement of use case** |
+| 05.02 |**Hands-on "AS-IS Process"** |
+| 12.03 | Decision Modeling class |
+| 26.03 | **Hands-on "To-be Process ** |
+| 02.04 | Microservices & API's + **"DMN"** |
+| 09.04 | |
+| 16.04 | |
+| 23.04 | |
+| 30.04 | |
+| 07.05 | |
+| 14.05 | |
+| 21.05 | |
+| 28.05 | |
+| 04.06 | |
