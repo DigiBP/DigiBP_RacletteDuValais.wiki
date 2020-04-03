@@ -1,6 +1,8 @@
+Tasks were followed within Microsoft Teams and assigned to each member. The team agreed that the process owner will be "Matthias Mann" since he was the person who brought the topic and had a deeper knowledge of the company and the process itself. However, all tasks were taken by each team member individually.
+
 After the first session, the project team was built and discussed the potential process to work on. The project team agreed upon the identified process to be automatized. The topic selected was "Lead Management process at AMAG" 
 
-The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and have a deeper knowledge of the company and the process itself.
+The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and has a deeper knowledge of the company and the process itself.
 
 As a first step,  an As-Is process of Lead Management was designed. We discussed and defined the variables that are needed for each task. 
 
