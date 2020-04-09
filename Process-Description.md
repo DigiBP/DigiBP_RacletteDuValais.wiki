@@ -13,6 +13,15 @@ After identifying the painkillers of the Lead Management process, an improved(to
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20v02%20(1).png" alt="AS-IS Process" width="600">
 
 # Chatbot Dialog
+Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Therefore, we will simulate a human-computer interaction natural language conversation to help the customer in the car configuration process. 
+
+Our goal is to improve the extisting process by making it more enjoyable and faster. When landing in the website from "Volkswagen" the customer had the possibility to use the chatbot to accelarate the process...
+
+
+Once landing in the main page of "VW" the ChatBot will pop-up and will guide the customer through a series of key questions in order to configure the car or ask for a test drive. At the end of the conversation, the chatbot will ask the customer to confirm the configuration or Test drive appointment, and it will ask whether the customer is willing to use face recognition when signing the contract.
+
+The data collected will be then send to a car dealer and he/she will use it to provide further detailed analysis to suggest a customer the best car option, regarding his/her budget, model type, add-ons, etc.
+
 In order to get to help on how to use "Dialogflow", please [click here](https://dialogflow.com/docs)
 
 # Decision Logic
