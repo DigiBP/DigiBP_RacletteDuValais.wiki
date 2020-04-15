@@ -9,8 +9,11 @@ A lead management process describes the systematic approach to funnel the custom
  
 Broadly speaking, the lead process consists of the following steps:
  
-1. Lead acquires information about the product
-2. Lead expresses interest to varying degrees
+1. Lead acquires information about the product, for example google searching "Volkswagen", reading product information
+2. Lead expresses purchasing interest to varying degrees, for example by configuring a vehicle or downloading catalogue
+3. Lead expresses explicit purchasing intention and is therefore considered a "Sales Qualified Lead", for example by requesting an offer for a vehicle.
+4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
+5. Lead either converts by signing the sales contract or is lost. 
 
 Example AMAG:
 1. Marketing Lead Process:
