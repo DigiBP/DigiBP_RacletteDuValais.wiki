@@ -23,6 +23,8 @@ A lead management process describes the systematic approach to funnel the custom
  
 Broadly speaking, the lead process consists of the following steps:
  
+![The Lead Funnel by Kotler, P. ; Rackham, N. ; Krishnaswamy, S.](https://hbr.org/resources/images/article_assets/hbr/0607/R0607E_E.gif)
+
 1. Lead acquires information about the product, for example google searching "Volkswagen", reading product information
 2. Lead expresses purchasing interest to varying degrees, for example by configuring a vehicle or downloading catalogue
 3. Lead expresses explicit purchasing intention and is therefore considered a "Sales Qualified Lead", for example by requesting an offer for a vehicle.
