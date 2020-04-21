@@ -41,4 +41,4 @@ The sales Lead process starts in CRM-System where a  sales agent is assigned to 
 Finally, the lead ends by signing a contract and, hopefully, the client becomes a satisfied and regular customer.
 
  
-Source: Kotler P., "Ending the war between sales and marketing", Harvard Business Review, 2006. Available at: https://www.yuswohady.com/wp-content/uploads/2010/10/Ending-War-Between-Sales-Marketing-Kotler.pdf
+Source: Kotler, P. ; Rackham, N. ; Krishnaswamy, S.: "Ending the war between sales and marketing", Harvard Business Review, 2006. Available at: https://hbr.org/2006/07/ending-the-war-between-sales-and-marketing
