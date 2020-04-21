@@ -1,5 +1,17 @@
 # The company 
-AMAG is a Swiss car importer and dealer for Audi, Volkswagen, Skoda, and SEAT cars, founded on January 3, 1945. As an official Swiss dealership, AMAG offers all the models of all the Volkswagen brands.
+
+AMAG is a Swiss car importer and dealer for Audi, Volkswagen, Skoda, and SEAT cars, founded on January 3, 1945. The AMAG Group is a Swiss group of companies mainly active in the automobile trade. The Group employs around 6500 people.
+
+The AMAG Group includes:
+AMAG Import AG
+AMAG Automobil und Motoren AG with over 80 of its own car dealership operations
+AMAG First AG
+AMAG Leasing AG
+AOC (AMAG Occasions-Center - Occasionshandel)
+AMAG Services AG (car rental Europcar)
+AMAG Parking AG
+
+The use case will focus on an operational process of AMAG Import AG. AMAG Import AG imports collaborates closely with the manufacturers of the German Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities. A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
 
 # Use Case Description  "Lead Management Process"
  
@@ -15,7 +27,8 @@ Broadly speaking, the lead process consists of the following steps:
 4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
 5. Lead either converts by signing the sales contract or is lost. 
 
-Example AMAG:
+The lead process at AMAG Import AG:
+
 1. Marketing Lead Process:
 A customer googles "Volkwagen", then he/she will enter to the visiting site and will be able to have a "Live-chat consultation" or to configure the model of the selected car. The potential customer will then select a car of his/her preference and start the configuration with the specifications he/she wants. after the ending of the car configuration. The customer will then face two options. The first one is to receive an offer inquiry referencing to the configured vehicle and/or to request a Test drive.
 
