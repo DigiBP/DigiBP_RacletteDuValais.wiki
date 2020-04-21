@@ -15,6 +15,8 @@ The use case will focus on an operational process of AMAG Import AG. AMAG Import
 
 # Use Case Description  "Lead Management Process"
  
+## Generalistic definition of leads and lead management
+
 "Sales and Marketing are responsible for a sequence of activities and events (sometimes called a funnel) that leads customers toward purchases and, hopefully, ongoing relationships" (Kotler, 2006). Marketing activities generate customer awareness, brand awareness, brand consideration, and brand preference. Sales activities include prospecting, defining needs, preparing and presenting proposals, negotiating contracts, and implementing the sale. A lead is generally defined as an explicit purchasing intention expressed by a person interested in a company's products or services (Kotler, 2006).
  
 A lead management process describes the systematic approach to funnel the customer's purchasing process from the first expression of purchasing intention to the successful sale. Through a standardized and complete lead management process, a company may establish a high standard of customer experience by pre-defining important touchpoints and by steering the sales organization through predefined milestones in the sale process. Further, a digitalized lead management process allows for the automation of tasks and a quick response to the lead's interactions with the company.
@@ -27,7 +29,7 @@ Broadly speaking, the lead process consists of the following steps:
 4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
 5. Lead either converts by signing the sales contract or is lost. 
 
-The lead process at AMAG Import AG:
+## The lead process at AMAG Import AG:
 
 1. Marketing Lead Process:
 A customer googles "Volkwagen", then he/she will enter to the visiting site and will be able to have a "Live-chat consultation" or to configure the model of the selected car. The potential customer will then select a car of his/her preference and start the configuration with the specifications he/she wants. after the ending of the car configuration. The customer will then face two options. The first one is to receive an offer inquiry referencing to the configured vehicle and/or to request a Test drive.
