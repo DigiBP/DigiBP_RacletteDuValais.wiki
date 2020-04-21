@@ -33,7 +33,7 @@ Broadly speaking, the lead process consists of the following steps:
 
 ## The lead process at AMAG Import AG:
 
-![](![Funnel_Custom](https://user-images.githubusercontent.com/61548593/79860332-c59d1b80-83d2-11ea-996e-76fd03918583.PNG))
+![Funnel_Custom](https://user-images.githubusercontent.com/61548593/79860332-c59d1b80-83d2-11ea-996e-76fd03918583.PNG)
 
 1. Marketing Lead Process:
 A customer googles "Volkwagen", then he/she will enter to the visiting site and will be able to have a "Live-chat consultation" or to configure the model of the selected car. The potential customer will then select a car of his/her preference and start the configuration with the specifications he/she wants. after the ending of the car configuration. The customer will then face two options. The first one is to receive an offer inquiry referencing to the configured vehicle and/or to request a Test drive.
