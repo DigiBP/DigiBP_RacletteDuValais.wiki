@@ -3,15 +3,15 @@
 AMAG is a Swiss car importer and dealer for Audi, Volkswagen, Skoda, and SEAT cars, founded on January 3, 1945. The AMAG Group is a Swiss group of companies mainly active in the automobile trade. The Group employs around 6500 people.
 
 The AMAG Group includes:
-AMAG Import AG
-AMAG Automobil und Motoren AG with over 80 of its own car dealership operations
-AMAG First AG
-AMAG Leasing AG
-AOC (AMAG Occasions-Center - Occasionshandel)
-AMAG Services AG (car rental Europcar)
-AMAG Parking AG
+* AMAG Import AG
+* AMAG Automobil und Motoren AG with over 80 of its own car dealership operations
+* AMAG First AG
+* AMAG Leasing AG
+* AOC (AMAG Occasions-Center - Occasionshandel)
+* AMAG Services AG (car rental Europcar)
+* AMAG Parking AG
 
-The use case will focus on an operational process of AMAG Import AG. AMAG Import AG imports collaborates closely with the manufacturers of the German Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities. A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
+The use case will focus on an operational process of AMAG Import AG. AMAG Import AG collaborates closely with the manufacturers of the German Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities. A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
 
 # Use Case Description  "Lead Management Process"
  
