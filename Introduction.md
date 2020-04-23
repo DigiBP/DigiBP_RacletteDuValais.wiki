@@ -23,19 +23,21 @@ AMAG Import AG collaborates closely with the manufacturers of the Volkswagen AG 
  
 A lead management process describes the systematic approach to funnel the customer's purchasing process from the first expression of purchasing intention to the successful sale. Through a standardized and complete lead management process, a company may establish a high standard of customer experience by pre-defining important touchpoints and by steering the sales organization through specific milestones in the sale process. Further, a digitalized lead management process allows for the automation of tasks and a quick response to the lead's interactions with the company.
  
-Broadly speaking, the lead process can be depicted in a funnel:
+Broadly speaking, the lead process can be depicted in a funnel depicting the lead's decision sequence:
  
 ![The Lead Funnel by Kotler, P. ; Rackham, N. ; Krishnaswamy, S.](https://hbr.org/resources/images/article_assets/hbr/0607/R0607E_E.gif)
+
+"Marketing is usually responsible for the first few steps—building customers’ brand awareness and brand preference, creating a marketing plan, and generating leads for sales. Then Sales executes the marketing plan and follows up on leads." (Kotler, 2006)
+
+## The lead process at AMAG Import AG:
+
+![Funnel_Custom](https://user-images.githubusercontent.com/61548593/79860332-c59d1b80-83d2-11ea-996e-76fd03918583.PNG)
 
 1. Lead acquires information about the product, for example Google searching "Volkswagen", reading product information
 2. Lead expresses purchasing interest to varying degrees, for example by configuring a vehicle or downloading catalogue
 3. Lead expresses explicit purchasing intention and is therefore considered a "Sales Qualified Lead", for example by requesting an offer for a vehicle.
 4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
 5. Lead either converts by signing the sales contract or is lost. 
-
-## The lead process at AMAG Import AG:
-
-![Funnel_Custom](https://user-images.githubusercontent.com/61548593/79860332-c59d1b80-83d2-11ea-996e-76fd03918583.PNG)
 
 1. Marketing Lead Process:
 A customer googles "Volkwagen", then he/she will enter to the visiting site and will be able to have a "Live-chat consultation" or to configure the model of the selected car. The potential customer will then select a car of his/her preference and start the configuration with the specifications he/she wants. after the ending of the car configuration. The customer will then face two options. The first one is to receive an offer inquiry referencing to the configured vehicle and/or to request a Test drive.
