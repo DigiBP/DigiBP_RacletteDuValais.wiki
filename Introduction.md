@@ -1,6 +1,6 @@
 # The company 
 
-AMAG is a Swiss car importer and dealer for Audi, Volkswagen, Skoda, and SEAT cars, founded on January 3, 1945. The AMAG Group is a Swiss group of companies mainly active in the automobile trade. The Group employs around 6500 people.
+The AMAG Group is a Swiss group of companies mainly active in the automobile trade of the Volkswagen AG brands Volkwagen, Audi, SEAT, SKODA and Volkswagen Nutzfahrzeuge. The Group employs around 6500 people in total.
 
 The AMAG Group includes:
 * AMAG Import AG
@@ -11,7 +11,9 @@ The AMAG Group includes:
 * AMAG Services AG (car rental Europcar)
 * AMAG Parking AG
 
-The use case will focus on an operational process of AMAG Import AG. AMAG Import AG collaborates closely with the manufacturers of the German Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities. A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
+The use case will focus on an operational process of AMAG Import AG.
+
+AMAG Import AG collaborates closely with the manufacturers of the Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities and coordinates central technical processes of all dealerships, such as the sales process in a highly customized customer relationship program (CRM). A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
 
 # Use Case Description  "Lead Management Process"
  
@@ -25,7 +27,7 @@ Broadly speaking, the lead process consists of the following steps:
  
 ![The Lead Funnel by Kotler, P. ; Rackham, N. ; Krishnaswamy, S.](https://hbr.org/resources/images/article_assets/hbr/0607/R0607E_E.gif)
 
-1. Lead acquires information about the product, for example google searching "Volkswagen", reading product information
+1. Lead acquires information about the product, for example Google searching "Volkswagen", reading product information
 2. Lead expresses purchasing interest to varying degrees, for example by configuring a vehicle or downloading catalogue
 3. Lead expresses explicit purchasing intention and is therefore considered a "Sales Qualified Lead", for example by requesting an offer for a vehicle.
 4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
