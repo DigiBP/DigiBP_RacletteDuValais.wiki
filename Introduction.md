@@ -23,7 +23,7 @@ AMAG Import AG collaborates closely with the manufacturers of the Volkswagen AG 
  
 A lead management process describes the systematic approach to funnel the customer's purchasing process from the first expression of purchasing intention to the successful sale. Through a standardized and complete lead management process, a company may establish a high standard of customer experience by pre-defining important touchpoints and by steering the sales organization through specific milestones in the sale process. Further, a digitalized lead management process allows for the automation of tasks and a quick response to the lead's interactions with the company.
  
-Broadly speaking, the lead process consists of the following steps:
+Broadly speaking, the lead process can be depicted in a funnel:
  
 ![The Lead Funnel by Kotler, P. ; Rackham, N. ; Krishnaswamy, S.](https://hbr.org/resources/images/article_assets/hbr/0607/R0607E_E.gif)
 
