@@ -39,12 +39,13 @@ Broadly speaking, the lead process can be depicted in a funnel depicting the lea
 4. Lead is handed over to the sales organizations, in case of AMAG independent car dealerships, within a CRM-system. The CRM-system contains milestones and a general, standardized selling process to guide the sales organizations and to ensure a high standard in customer service. 
 5. Lead either converts by signing the sales contract or is lost. 
 
-1. Marketing Lead Process:
-A customer googles "Volkwagen", then he/she will enter to the visiting site and will be able to have a "Live-chat consultation" or to configure the model of the selected car. The potential customer will then select a car of his/her preference and start the configuration with the specifications he/she wants. after the ending of the car configuration. The customer will then face two options. The first one is to receive an offer inquiry referencing to the configured vehicle and/or to request a Test drive.
+1. Marketing Lead:
+The lead acquires information about the product, for example Google searching "Volkswagen", reading product information. The purchasing interest is expressed in varying degrees, for example by configuring a vehicle, downloading catalogues or price lists. The more lead involvement, the stronger the expressed purchasing interest. 
 
-2. SALES Qualified Lead Process 
-The sales Lead process starts in CRM-System where a  sales agent is assigned to the customer in order to contact him/her and continue through the lead's requirements to guarantee the best consultation (pre-defined categories. The sales agent will then makes a test drive if wished or makes a binding offer on the selected vehicle.
-Finally, the lead ends by signing a contract and, hopefully, the client becomes a satisfied and regular customer.
+The handover from marketing lead to sales qualified lead occurs, when the lead explicitly states the purchaisng intention by an offer inquiry or a test drive inquiry.
+
+2. SALES Qualified Lead:
+The sales Lead process starts in CRM-System where a  sales agent is assigned to the customer in order to contact him/her and continue through the lead's requirements to guarantee the best consultation The sales agent will then makes a test drive if wished or makes a binding offer on the selected vehicle. Finally, the lead ends by signing a contract and, hopefully, the client a loyal customer in the aftersales category as well as for future sales. 
 
  
 Source: Kotler, P. ; Rackham, N. ; Krishnaswamy, S.: "Ending the war between sales and marketing", Harvard Business Review, 2006. Available at: https://hbr.org/2006/07/ending-the-war-between-sales-and-marketing
