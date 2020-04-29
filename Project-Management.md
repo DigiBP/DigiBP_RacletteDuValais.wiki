@@ -14,3 +14,8 @@ In a second step,  a To-be process was made.
 ............
 
 Finally, everything was integrated and tested. A PowerPoint presentation was made in order to provide an overview of the whole project.
+
+# Project Scenario
+
+
+# Project Goal
