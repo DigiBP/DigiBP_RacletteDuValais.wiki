@@ -11,9 +11,7 @@ The AMAG Group includes:
 * AMAG Services AG (car rental Europcar)
 * AMAG Parking AG
 
-The use case will focus on an operational process of AMAG Import AG.
-
-AMAG Import AG collaborates closely with the manufacturers of the Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities and coordinates central technical processes of all dealerships, such as the sales process in a highly customized customer relationship program (CRM). A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
+The use case will focus on an operational process of AMAG Import AG. AMAG Import AG collaborates closely with the manufacturers of the Volkswagen AG brands and distributes the cars to AMAG garages and independent dealerhips. AMAG Import AG further offers brand-specific support and executes large-scale, national marketing and sponsoring activities and coordinates central technical processes of all dealerships, such as the sales process in a highly customized customer relationship program (CRM). A modern training centre ensures that the know-how of all employees and dealerships is always up to date, both in technical matters and with regard to sales and customer processes. 
 
 # Use Case Description  "Lead Management Process"
  
