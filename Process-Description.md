@@ -27,4 +27,5 @@ In order to get to help on how to use "Dialogflow", please [click here](https://
 # Decision Logic
 
 # Face recognition
-Customers need so sign their contract in some way. Through a website, customer can sign their contract digitally. The identification is through the face-api, a javascript library. That means that the identification is conducted on directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality this would not be done of course, as a secure identification would not be possible.
+Customers need so sign their contract in some way. With this approach, this happens through a website. Like this Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible.
+
