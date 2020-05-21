@@ -33,9 +33,14 @@ The identification starts by filling out the form. It includes First name, Last 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AuthPage.png" width="700">
 
+***
+
 The customer needs to activate his or her camera so that website can start the identification. Once activated, the camera images is showed on the screen. On the example image here, the black part would show the webcam video. The customer is informed, to look directly to the camera and click then on “sign now”. In the background this creates a picture for the identification. 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/IdentificationPage.png" width="700">
+
+
+***
 
 When the identification is successful with a certain amount security reached, the customer will be redirected to success page and the clerk can deliver the car. If that not the case, the customer is informed that the process was not successful, and the website proposes to try it again.
 
