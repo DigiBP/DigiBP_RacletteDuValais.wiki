@@ -29,6 +29,15 @@ In order to get to help on how to use "Dialogflow", please [click here](https://
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible.
 
+The identification starts by filling out the form. It includes First name, Last name and the upload of the driver’s license. Those fields are all required. Once finished, with a click on the next button, the data is processed, and the customer is redirected to the contract page on which the actual identification will happen.
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AuthPage.png" width="700">
+
+The customer needs to activate his or her camera so that website can start the identification. Once activated, the camera images is showed on the screen. On the example image here, the black part would show the webcam video. The customer is informed, to look directly to the camera and click then on “sign now”. In the background this creates a picture for the identification. 
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/IdentificationPage.png" width="700">
+
+When the identification is successful with a certain amount security reached, the customer will be redirected to success page and the clerk can deliver the car. If that not the case, the customer is informed that the process was not successful, and the website proposes to try it again.
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="700">
+
