@@ -8,19 +8,18 @@ The AS-IS process described below helped us to identify the processes that can b
 
 
 # To-BE Process
-After identifying the painkillers of the Lead Management process, an improved(to-be) process is developed. The goal is to minimize non-necessary steps through automatization of some tasks. For instance, the inclusion of chatbot and face recognition to sign a contract. Below the to-be process.
+After identifying the painpoints of the Lead Management process, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20v03.png" alt="AS-IS Process" width="600">
 
 # Chatbot Dialog
-Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Therefore, we will simulate a human-computer interaction natural language conversation to help the customer in the car configuration process. 
+Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the lead in the car configuration process. 
 
-Our goal is to improve the extisting process by making it more enjoyable and faster. When landing in the website from "Volkswagen" the customer had the possibility to use the chatbot to accelarate the process...
+Our goal is to improve the extisting process by making it more enjoyable, intuitive and faster. The improvements should lead to a higher conversion rate of marketing leads to sales qualified leads.
 
+When accessing the website from "Volkswagen" the customer has the possibility to use the chatbot to identify the car model based on an automated requirements analysis. Once landing in the main page of "VW" the ChatBot will pop up and guide the customer through a series of key questions in order to configure the car or ask for a test drive. At the end of the conversation, the chatbot will ask the customer to confirm the configuration or test drive inquiry, and it will ask whether the customer is willing to use face recognition when signing the contract.
 
-Once landing in the main page of "VW" the ChatBot will pop-up and will guide the customer through a series of key questions in order to configure the car or ask for a test drive. At the end of the conversation, the chatbot will ask the customer to confirm the configuration or Test drive appointment, and it will ask whether the customer is willing to use face recognition when signing the contract.
-
-The data collected will be then send to a car dealer and he/she will use it to provide further detailed analysis to suggest a customer the best car option, regarding his/her budget, model type, add-ons, etc.
+The data collected will be then sent to the car dealer closest to the lead's address. The dealership's sales agents will use the information as a basis for a more detailed customer requirements analysis to consult the lead in finding the best car model type, add-ons, accessories etc.
 
 In order to get to help on how to use "Dialogflow", please [click here](https://dialogflow.com/docs)
 
