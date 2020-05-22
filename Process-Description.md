@@ -43,9 +43,9 @@ System Entities
 
 ## Dialogflow Intents
 
-* "Welcome" Greets the lead and inquires his/her first name.
-** Entity: @sys.given-name
-*
+* "Welcome" Greets the lead and inquires his/her first name. Inquires whether the lead needs assistance for a car configuration or directly wants a test drive. Entity: @sys.given-name
+* "configureCar" guides the lead through a series of questions to understand his/her requirements for a car purchase. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
+* "offer_inquiry"
 
 # Decision Logic
 
