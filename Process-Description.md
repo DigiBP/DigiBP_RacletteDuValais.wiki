@@ -41,6 +41,12 @@ System Entities
 
 * @sys.geo-city, @sys.given-name, @sys.last-name, @sys.zip-code, @sys.phone-number are used to store the lead's respective data inputs.
 
+## Dialogflow Intents
+
+* "Welcome" Greets the lead and inquires his/her first name.
+** Entity: @sys.given-name
+*
+
 # Decision Logic
 
 # Face recognition
