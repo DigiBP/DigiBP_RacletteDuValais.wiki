@@ -23,6 +23,20 @@ The data collected will be then sent to the car dealer closest to the lead's add
 
 In order to get to help on how to use "Dialogflow", please [click here](https://dialogflow.com/docs)
 
+## Dialogflow Entities
+
+To capture and usefully categorize the lead's preferences and data, several custom and system entities are used in dialogflow. 
+
+### Custom Entities
+
+* @Color_List is used to capture the Lead's color preference of the car. It includes most commonly used colors as found in https://simple.wikipedia.org/wiki/Colour
+* @Engine contains the three most common engine types gasoline, diesel and eletric as well as several corresponding synonyms.
+* @Purchasing_Motive contains a list of potential main reasons for purchasing a car. The values correspond to AMAG's CRM system of the same step in the sales process.  
+* @Special_Req contains two questions regarding special requirements of the customer. The values correspond to AMAG's CRM system of the same step in the sales process. 
+* @Travel_Type contains a list of the various travelling situations, such as "City", "Highway" or "Offroad" which might significantly impact the decision for a specific model. It further includes various synonyms. The values correspond to AMAG's CRM system of the same step in the sales process. 
+* @User_RequestType contains the two possible types of requests/inquiries the lead may have: Offer or Test drive. It also includes various synonyms to enable a natural conversation with the chatbot. 
+* @Vehicle_Users contains four categories indicating how many people will be transported with the car. The values correspond to AMAG's CRM system of the same step in the sales process. 
+
 # Decision Logic
 
 # Face recognition
