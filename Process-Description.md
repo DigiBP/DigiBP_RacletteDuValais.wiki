@@ -44,12 +44,17 @@ System Entities
 ## Dialogflow Intents
 
 ### Welcome Intent
-Greets the lead and inquires the first name. Inquires whether the lead needs assistance for a car configuration or directly wants a test drive to trigger the next adequate intent. Entity: @sys.given-name
+Greets the lead and inquires the first name. Inquires whether the lead needs assistance for a car configuration or directly wants a test drive to trigger the next adequate intent. Required entity: @sys.given-name
 
 ![01_Welcome_Intent](https://user-images.githubusercontent.com/61548593/82831211-16af9c00-9eb8-11ea-8610-c2b1bc614a04.PNG)
 
+### Configure Car Intent
 
-* "configureCar" guides the lead through a series of questions to understand their requirements for a car purchase. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
+This intent guides the lead through a series of questions to understand their requirements for a car purchase. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
+
+![Configuration_Intent](https://user-images.githubusercontent.com/61548593/82835874-942dd900-9ec5-11ea-98c8-2e3b5d9d7512.gif)
+
+
 * "offer_inquiry" guides the lead through a series of questions to gather the lead's contact data. Entities 
 
 # Decision Logic
