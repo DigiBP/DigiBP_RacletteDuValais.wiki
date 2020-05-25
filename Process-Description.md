@@ -46,8 +46,6 @@ System Entities
 ### Welcome Intent
 Greets the lead and inquires the first name. Inquires whether the lead needs assistance for a car configuration or directly wants a test drive to trigger the next adequate intent. Required entity: @sys.given-name
 
-![01_Welcome_Intent](https://user-images.githubusercontent.com/61548593/82831211-16af9c00-9eb8-11ea-8610-c2b1bc614a04.PNG)
-
 ### Configure Car Intent
 
 This intent guides the lead through a series of questions to understand their requirements for a car purchase. The responses are categorized within the entities. The entity categories are submitted to Google Sheets via Integromat and a webhook including the session ID. Within Google Sheets, the calculation is performed based on the inputs provided by the chatbot and the model suggestion returned through a response webhook. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
