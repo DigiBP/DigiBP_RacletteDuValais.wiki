@@ -68,13 +68,13 @@ Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a s
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Integromat_chatbot_%23.PNG" width="600">
 
-##1: Reporting
+## 1: Reporting
 
-##2: Configuration Intent
+## 2: Configuration Intent
 
-##3: Test Drive Intent
+## 3: Test Drive Intent
 
-##4: Offer Inquiry Intent
+## 4: Offer Inquiry Intent
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible.
