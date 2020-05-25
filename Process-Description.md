@@ -52,7 +52,7 @@ Greets the lead and inquires the first name. Inquires whether the lead needs ass
 
 This intent guides the lead through a series of questions to understand their requirements for a car purchase. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
 
-![Configuration_Intent](Images/configuration_intent.gif)
+![Configuration_Intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configuration_intent.gif)
 
 
 * "offer_inquiry" guides the lead through a series of questions to gather the lead's contact data. Entities 
