@@ -5,13 +5,20 @@ Tasks were followed within Microsoft Teams and assigned to each member. The team
 # Roles
 The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and has a deeper knowledge of the company and the process itself.
 
+Attila is in charge of the technical aspects of our process, as well as the development of the face recognition system.
+
+Juan is in charge of the decising of the process, as well as the keep up-to-date the documentation.
+
 # Project Steps
 To ensure we are on the right track, coaching sessions were needed. During the coaching sessions, different inputs were given by our supervisor "Maja" and were tremendously helpful to achieve an outstanding outcome of our Lead Management project.
 
 As a first step,  an As-Is process of Lead Management was designed. We discussed and defined the variables that are needed for each task. 
 
-In a second step, a To-be process was made. We decided that in order to improve the leads, it was necessary to automatize some process. We came up with the conclusion that the best way to make a process leaner was through a chatbot. The chabot will help to achieve our goal. Our goal is to improve the extisting process by making it more enjoyable, intuitive and faster. The improvements should lead to a higher conversion rate of marketing leads to sales qualified leads.
+In a second step, a To-be process was made. We decided that in order to improve the leads, it was necessary to automatize some process. We came up with the conclusion that the best way to make a process leaner was through a chatbot. Hence, the chabot will help to achieve our goal. Our goal is to improve the extisting process by making it more enjoyable, intuitive and faster. 
 
+In a third step, the development of chatbot was made with dialogflow, we define the intents and agents needed to get a conversational flow with a customer, which hopefully will end in a sale.
+
+In a fourth step, we develop a face recognition, which allows 
 
 Finally, everything was integrated and tested. A PowerPoint presentation was made in order to provide an overview of the whole project.
 

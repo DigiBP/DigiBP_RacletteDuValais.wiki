@@ -7,7 +7,7 @@
 |Matthias Mann | matthias.mann@students.fhnw.ch|Automatization (Technical)|
 
 
-# The project timeframe:
+# The Project timeline:
 | date | description |
 |---|---|
 | 20.02 | Introduction to the class + **building groups** |
