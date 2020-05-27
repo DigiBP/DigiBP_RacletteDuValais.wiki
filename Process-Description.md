@@ -7,10 +7,10 @@ The AS-IS process described below helped us to identify the processes that can b
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AS-IS%20Process.png" alt="AS-IS Process" width="600">
 
 
-# To-BE Process
+# TO-BE Process
 After identifying the painpoints of the Lead Management process, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20v03.png" alt="AS-IS Process" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20Racclete%20V.22.15.png" alt="TO-BE Process" width="600">
 
 # Chatbot Dialog
 Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the lead in the car configuration process. 
