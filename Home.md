@@ -1,4 +1,4 @@
-Raclette's team welcome you to our repository.
+Raclette's team welcome you to our Wiki repository.
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Raclette.png" alt="AS-IS Process" width="600">
 
 
