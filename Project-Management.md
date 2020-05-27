@@ -26,9 +26,9 @@ Finally, everything was integrated and tested. A PowerPoint presentation was mad
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Raclette%20Timeline.png" alt="AS-IS Process" width="600">
 
 # Project Goal
--Save Time for customer decision making.
--Increase lead and therefore sales.
--Increase customer satisfaction.
--Reduce purchasing dropping
--Increase automation.
--Reduce tasks redundancies
+|-Save Time for customer decision making.|
+|-Increase lead and therefore sales.|
+|-Increase customer satisfaction.|
+|-Reduce purchasing dropping|
+|-Increase automation.|
+|-Reduce tasks redundancies|
