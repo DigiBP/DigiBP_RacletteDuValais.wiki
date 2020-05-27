@@ -27,6 +27,7 @@ Finally, everything was integrated and tested. A PowerPoint presentation was mad
 
 # Project Goals
 |Goals|
+|---|
 |-Save Time for customer decision making.|
 |-Increase lead and therefore sales.|
 |-Increase customer satisfaction.|
