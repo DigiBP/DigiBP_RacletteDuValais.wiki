@@ -1,4 +1,4 @@
-The main purpose of this module was to identify the process of a chosen company or a given use case that could be improved and digitalized. After the first session, the project team was built and discussed the potential process to work on. The project team agreed upon the identified process to be automatized. The topic selected was "Lead Management process at AMAG" 
+The main purpose of this module was to identify the process of a chosen company or a given use case that could be improved and digitalized. After the first session, the project team was built, and discussed the potential process to work on. The project team agreed upon the identified process to be automatized. The topic selected was "Lead Management process at AMAG." 
 
 Tasks were followed within Microsoft Teams and assigned to each member. The team agreed that the process owner will be "Matthias Mann" since he was the person who brought the topic and had a deeper knowledge of the company and the process itself. However, all tasks were taken by each team member individually.
 
@@ -6,12 +6,12 @@ Tasks were followed within Microsoft Teams and assigned to each member. The team
 The team agreed that the process owner will be "Matthias Mann" since he's the person who brought the topic and has a deeper knowledge of the company and the process itself.
 
 # Project Steps
-To ensure we are on the right track, coaching sessions were needed. During the coaching sessions, different inputs were given by our supervisor "Maja" and were tremendously helpful to achieve an outstanding outcome of our Lead Management project
+To ensure we are on the right track, coaching sessions were needed. During the coaching sessions, different inputs were given by our supervisor "Maja" and were tremendously helpful to achieve an outstanding outcome of our Lead Management project.
 
 As a first step,  an As-Is process of Lead Management was designed. We discussed and defined the variables that are needed for each task. 
 
-In a second step,  a To-be process was made.
-............
+In a second step, a To-be process was made. We decided that in order to improve the leads, it was necessary to automatize some process. We came up with the conclusion that the best way to make a process leaner was through a chatbot. The chabot will help to achieve our goal. Our goal is to improve the extisting process by making it more enjoyable, intuitive and faster. The improvements should lead to a higher conversion rate of marketing leads to sales qualified leads.
+
 
 Finally, everything was integrated and tested. A PowerPoint presentation was made in order to provide an overview of the whole project.
 
