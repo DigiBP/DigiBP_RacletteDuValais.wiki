@@ -70,6 +70,8 @@ Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a s
 
 ## 1: Reporting
 
+This webhook transfers the session ID to the Google Sheets the moment a lead inters their name. This webhook is used purely for reporting purposes. It enables us to analyze how many started chats there were, providing the basis for conclusions such as how many charts are started and how many are concluded with a lead.
+
 ## 2: Configuration Intent
 
 ## 3: Test Drive Intent
