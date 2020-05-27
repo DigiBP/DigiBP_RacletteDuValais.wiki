@@ -25,7 +25,8 @@ Finally, everything was integrated and tested. A PowerPoint presentation was mad
 # Project Timeline
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Raclette%20Timeline.png" alt="AS-IS Process" width="600">
 
-# Project Goal
+# Project Goals
+|Goals|
 |-Save Time for customer decision making.|
 |-Increase lead and therefore sales.|
 |-Increase customer satisfaction.|
