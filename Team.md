@@ -18,10 +18,10 @@
 | 02.04 | Automation and Service Integration 1  |
 | 09.04 | **Hands-on "Microservices & API's ** |
 | 16.04 | Collaboration and Service Integration II|
-| 23.04 | |
-| 30.04 | |
-| 07.05 | |
-| 14.05 | |
-| 21.05 | |
-| 28.05 | |
-| 04.06 | |
+| 23.04 | Coaching|
+| 30.04 | Artificial Intelligence for BPM |
+| 07.05 | Process Mining |
+| 14.05 | Robotic Process Automation (RPA)|
+| 21.05 | Public Holiday|
+| 28.05 | Coaching |
+| 04.06 | Final presentation|
