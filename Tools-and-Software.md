@@ -2,7 +2,7 @@ The tools and software used were:
 
 | Tool / Software  | Description |
 | ------------- | ------------------ |
-| Camunda Modeler | We used Camunda Modeler to create our BPMN models. The modeler is based on [bpmn.io] (http://bpmn.io/).  |
+| Camunda Modeler | We used Camunda Modeler to create our BPMN models. The modeler is based on (http://bpmn.io/).  |
 | GitHub| We used Github as a collaboration tool for the versioning of the models, and follow up to the project kanban. |
 | Visual Studio Code | We used to update the versions of our processes as well as the manage of our Wiki. |
 | Heroku | We used Heroku platform to deploy our processes of Camunda in the cloud. |
