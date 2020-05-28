@@ -86,9 +86,9 @@ ScoringInput:
 
 ScoringCalc:
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="300">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="350">
 
-Calculation Example for the Polo Score:
+Calculation example for the Polo Score:
 
 `=VLOOKUP(Incoming_Configuration!C2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!D2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!F2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!G2,ScoringInput!A:B,2,FALSE) + VLOOKUP(Incoming_Configuration!H2,ScoringInput!A:B,2,FALSE)`
 
@@ -96,9 +96,17 @@ Calculation of the model recommendation:
 
 `=IFERROR (ifs(and(B2>C2 , B2>D2, B2>E2), "Polo", and(C2>B2 , C2>D2, C2>E2), "Golf", and(D2>C2 , D2>C2, D2>E2), "Touareg", and(E2>C2 , E2>C2, E2>D2), "ID.3"), "Golf")`
 
-The _IFERROR_ serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
+`IFERROR` serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
+
+Webhook response: 
+
+`{"fulfillmentText" : "Thank you for answering the questions. Based on the requirements analysis, I suggest you the model {{Recommendation (F)}}. Would you like a non-binding offer for a brand new, shiny {{2.queryResult.parameters.color}} {{10.`0`}}? Or would you like to test drive the {{Recommendation (F)}}?"}`
+
+The webhook response returns the 
 
 ## 3: Test Drive Intent
+
+
 
 ## 4: Offer Inquiry Intent
 
