@@ -180,16 +180,16 @@ We have connected the Google Sheets File to PowerBI to perform various analyses 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="800">
 
 Performance Indicators:
-No. of Chats = Sum of started chats
-No. of Leads = Sum of test drive inquiries and offer inquiries
-No. of Face Recognitions = Sum of Face Recognitions with "Success" = "True"
-Conversion Chat to Lead = No of Leads / No of Chats
+* No. of Chats = Sum of started chats
+* No. of Leads = Sum of test drive inquiries and offer inquiries
+* No. of Face Recognitions = Sum of Face Recognitions with "Success" = "True"
+* Conversion Chat to Lead = No of Leads / No of Chats
 
 Dimensions:
-Model
-Geography
-Date
-Time
+* Model
+* Geography
+* Date
+* Time
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDataModel.PNG" width="400">
 
