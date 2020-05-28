@@ -81,14 +81,22 @@ Filtering through the intent's display name, all configuration inputs provided b
 In "ScoringCalc", a calculation is performed based on the lead's responses to determine the optimal vehicle for recommendation. A Vlookup for every model is performed to the sheet "ScoringInput" returning the model's correspondig value for the lead's response in each entity. 
 
 ScoringInput: 
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringInput.PNG" width="250">
 
 ScoringCalc:
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="250">
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="300">
+
+Calculation Example for the Polo Score:
 
 `=VLOOKUP(Incoming_Configuration!C2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!D2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!F2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!G2,ScoringInput!A:B,2,FALSE) + VLOOKUP(Incoming_Configuration!H2,ScoringInput!A:B,2,FALSE)`
 
+Calculation of the model recommendation: 
 
+`=IFERROR (ifs(and(B2>C2 , B2>D2, B2>E2), "Polo", and(C2>B2 , C2>D2, C2>E2), "Golf", and(D2>C2 , D2>C2, D2>E2), "Touareg", and(E2>C2 , E2>C2, E2>D2), "ID.3"), "Golf")`
+
+The _IFERROR_ serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
 
 ## 3: Test Drive Intent
 
