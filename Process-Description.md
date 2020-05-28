@@ -191,6 +191,8 @@ Dimensions:
 * Date
 * Time
 
+Data model: 
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDataModel.PNG" width="400">
 
 The Dashboard allows us following insights: 
