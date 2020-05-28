@@ -98,15 +98,22 @@ Calculation of the model recommendation:
 
 `IFERROR` serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
 
+Returning the model recommendation for the corresponding ID:
+
+`select F
+where "{{2.session}}" = A`
+
 Webhook response: 
 
 `{"fulfillmentText" : "Thank you for answering the questions. Based on the requirements analysis, I suggest you the model {{Recommendation (F)}}. Would you like a non-binding offer for a brand new, shiny {{2.queryResult.parameters.color}} {{Recommendation (F)}}? Or would you like to test drive the {{Recommendation (F)}}?"}`
 
-The webhook response returns the 
+The webhook response returns the calculated recommendation from column F for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's preferred color. 
 
 ## 3: Test Drive Intent
 
+Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
 
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="450">
 
 ## 4: Offer Inquiry Intent
 
