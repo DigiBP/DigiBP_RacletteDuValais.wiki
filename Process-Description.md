@@ -113,7 +113,7 @@ The webhook response returns the calculated recommendation from column F for the
 
 Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="450">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
 
 In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
 
@@ -123,7 +123,7 @@ Using latitude and longitude it is possible to calculate the distance between tw
 
 `O1` and `N1` refer to longitude and latitude of the most recent lead determined by the formula `VLOOKUP(MAX(Incoming_TestDrive!I:I),Incoming_TestDrive!I:J,2)`
  
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/DealershipsTD.PNG" width="450">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/DealershipsTD.PNG" width="600">
 
 
 "RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
