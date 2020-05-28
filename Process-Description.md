@@ -173,3 +173,8 @@ When the identification is successful with a certain amount security reached, th
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="700">
 
+# Reporting
+
+We have connected the Google Sheets File to PowerBI to perform various analyses around the process in a dashboard. 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="600">
