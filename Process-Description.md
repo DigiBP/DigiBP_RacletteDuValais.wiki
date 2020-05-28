@@ -115,9 +115,18 @@ Filtering through the intent's display name, all test drive inquiry inputs provi
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="450">
 
-In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". "RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
+In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
 
-The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City. The sheet GeoData contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). 
+Using latitude and longitude it is possible to calculate the distance between two locations using the formula
+
+`=2 * 6371000 * ASIN(SQRT((SIN(($O$1*(3.14159/180)-J2*(3.14159/180))/2))^2+COS($O$1*(3.14159/180))*COS(J2*(3.14159/180))*SIN(((I2*(3.14159/180)-$N$1*(3.14159/180))/2))^2))`
+
+ 
+
+"RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
+
+
+
 
 ## 4: Offer Inquiry Intent
 
