@@ -86,7 +86,7 @@ ScoringInput:
 
 ScoringCalc:
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="350">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="450">
 
 Calculation example for the Polo Score:
 
@@ -100,7 +100,7 @@ Calculation of the model recommendation:
 
 Webhook response: 
 
-`{"fulfillmentText" : "Thank you for answering the questions. Based on the requirements analysis, I suggest you the model {{Recommendation (F)}}. Would you like a non-binding offer for a brand new, shiny {{2.queryResult.parameters.color}} {{10.`0`}}? Or would you like to test drive the {{Recommendation (F)}}?"}`
+`{"fulfillmentText" : "Thank you for answering the questions. Based on the requirements analysis, I suggest you the model {{Recommendation (F)}}. Would you like a non-binding offer for a brand new, shiny {{2.queryResult.parameters.color}} {{Recommendation (F)}}? Or would you like to test drive the {{Recommendation (F)}}?"}`
 
 The webhook response returns the 
 
