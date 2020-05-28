@@ -175,6 +175,27 @@ When the identification is successful with a certain amount security reached, th
 
 # Reporting
 
-We have connected the Google Sheets File to PowerBI to perform various analyses around the process in a dashboard. 
+We have connected the Google Sheets File to PowerBI to perform various analyses around the process in a dashboard.  
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="800">
+
+Performance Indicators:
+No. of Chats = Sum of started chats
+No. of Leads = Sum of test drive inquiries and offer inquiries
+No. of Face Recognitions = Sum of Face Recognitions with "Success" = "True"
+Conversion Chat to Lead = No of Leads / No of Chats
+
+Dimensions:
+Model
+Geography
+Date
+Time
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDataModel.PNG" width="400">
+
+The Dashboard allows us following insights: 
+* Are we on track with our targeted chat to lead conversion?
+* Do we need to adjust the model calculating logic? Are the recommended models plausible in their ratios?
+* Where do our leads come from? Do we need to expand in certain Swiss areas?
+* How do the Leads fluctuate in time? This insight might help us in allocating resources to follow up on the leads.
+* Are there specific hours where chats are started more frequently? This insight might help us in allocating resources to follow up on the leads.
