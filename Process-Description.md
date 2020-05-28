@@ -80,6 +80,8 @@ Filtering through the intent's display name, all configuration inputs provided b
 
 In "ScoringCalc", a calculation is performed based on the lead's responses to determine the optimal vehicle for recommendation. A Vlookup for every model is performed to the sheet "ScoringInput" returning the model's correspondig value for the lead's response in each entity. 
 
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringInput.PNG" width="300">
+
 `=VLOOKUP(Incoming_Configuration!C2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!D2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!F2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!G2,ScoringInput!A:B,2,FALSE) + VLOOKUP(Incoming_Configuration!H2,ScoringInput!A:B,2,FALSE)`
 
 
