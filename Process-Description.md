@@ -68,11 +68,21 @@ Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a s
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Integromat_chatbot_%23.PNG" width="600">
 
+The chatbot is connected to Google Sheets through Integromat using webhooks. The router determines the lead's intent and writes the data in to the according sheet. Calculations are performed in Google Sheets and returned to the Chatbot based on the session IDs using webhook responses. Each connection will be described in detail in the following sections. 
+
 ## 1: Reporting
 
-This webhook transfers the session ID to the Google Sheets the moment a lead inters their name. This webhook is used purely for reporting purposes. It enables us to analyze how many started chats there were, providing the basis for conclusions such as how many charts are started and how many are concluded with a lead.
+This webhook transfers the session ID with a timestamp to the Google Sheet "Incoming_Chat" the moment a lead inters their name. This webhook is used purely for reporting purposes. It provides the basis for conclusions such as to how many charts are started and how many are concluded with a lead or whether there are popular times and dates the chats are started. 
 
 ## 2: Configuration Intent
+
+Filtering through the intent's display name, all configuration inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_Configuration" including a timestamp, session ID and each of the entities' input by the lead (@Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List). The inputs are transferred to the Sheet "ScoringCalc". 
+
+In "ScoringCalc", a calculation is performed based on the lead's responses to determine the optimal vehicle for recommendation. A Vlookup for every model is performed to the sheet "ScoringInput" returning the model's correspondig value for the lead's response in each entity. 
+
+`=VLOOKUP(Incoming_Configuration!C2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!D2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!F2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!G2,ScoringInput!A:B,2,FALSE) + VLOOKUP(Incoming_Configuration!H2,ScoringInput!A:B,2,FALSE)`
+
+
 
 ## 3: Test Drive Intent
 
