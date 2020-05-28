@@ -70,11 +70,11 @@ Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a s
 
 The chatbot is connected to Google Sheets through Integromat using webhooks. The router determines the lead's intent and writes the data in to the according sheet. Calculations are performed in Google Sheets and returned to the Chatbot based on the session IDs using webhook responses. Each connection will be described in detail in the following sections. 
 
-## 1: Reporting
+## 1 Started Chats
 
 This webhook transfers the session ID with a timestamp to the Google Sheet "Incoming_Chat" the moment a lead inters their name. This webhook is used purely for reporting purposes. It provides the basis for conclusions such as to how many charts are started and how many are concluded with a lead or whether there are popular times and dates the chats are started. 
 
-## 2: Configuration Intent
+## 2 Configuration Intent
 
 Filtering through the intent's display name, all configuration inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_Configuration" including a timestamp, session ID and each of the entities' input by the lead (@Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List). The inputs are transferred to the Sheet "ScoringCalc". 
 
@@ -109,7 +109,7 @@ Webhook response:
 
 The webhook response returns the calculated recommendation from column F for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's preferred color. 
 
-## 3: Test Drive Intent
+## 3 Test Drive Intent
 
 Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
 
@@ -137,7 +137,7 @@ Webhook response:
 
 The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's first and last name. 
 
-## 4: Offer Inquiry Intent
+## 4 Offer Inquiry Intent
 
 Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. 
 
