@@ -113,18 +113,21 @@ The webhook response returns the calculated recommendation from column F for the
 
 Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
 
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
+
 
 In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
 
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/DealershipsTD.PNG" width="600">
 
-Using latitude and longitude it is possible to calculate the column `Distance` between two locations using the following formula:
+
+Using latitude and longitude it is possible to calculate the column `Distance` between two locations in meters through the following formula:
 
 `=2 * 6371000 * ASIN(SQRT((SIN(($O$1*(3.14159/180)-J2*(3.14159/180))/2))^2+COS($O$1*(3.14159/180))*COS(J2*(3.14159/180))*SIN(((I2*(3.14159/180)-$N$1*(3.14159/180))/2))^2))`
 
-`N1` and `O1` refer to longitude and latitude of the most recent lead. For example, `N1` is determined by the formula `VLOOKUP(MAX(Incoming_TestDrive!I:I),Incoming_TestDrive!I:J,2)`. 
- 
+`N1` and `O1` refer to longitude and latitude of the most recent lead. For example, `N1` is determined by the formula `VLOOKUP(MAX(Incoming_TestDrive!I:I),Incoming_TestDrive!I:J,2)`. `Rank` ist determined by `RANK(L2,L:L,true)`. The dealer with rank 1 is closest to the most recent test drive lead's residence. The corresponding dealer is transferred to the sheet "Incoming_TestDrive" in column `H` with the formula `VLOOKUP(1,DealershipTestDrive!A:E,5,false)`.  
 
 
 
