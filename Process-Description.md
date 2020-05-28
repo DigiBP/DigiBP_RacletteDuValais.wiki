@@ -139,6 +139,18 @@ The webhook response returns the calculated recommendation from column H for the
 
 ## 4: Offer Inquiry Intent
 
+Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. 
+
+Returning the dealer recommendation for the corresponding ID from "Incoming_OfferInquiry":
+
+`select H where "{{2.session}}" = B`
+
+Webhook response:
+
+`{"fulfillmentText" : "Thank you for submitting your contact details, {{2.queryResult.outputContexts[].parameters.givenName.original}}  {{2.queryResult.outputContexts[].parameters.lastname.original}}. You will be shortly contacted by {{RecommendDealer (H)}}."}`
+
+The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. Again, the response references back to the lead's first and last name for a more relatable chatbot experience. 
+
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible.
 
