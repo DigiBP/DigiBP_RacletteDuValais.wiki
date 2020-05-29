@@ -155,7 +155,7 @@ The webhook response returns the calculated recommendation from column H for the
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
-To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API used to store the successful identification.
+To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API is used to store the successful identfied customers.
 
 The identification starts by filling out the form. It includes First name, Last name and the upload of the driver’s license. Those fields are all required. Once finished, with a click on the next button, the data is processed, and the customer is redirected to the contract page on which the actual identification will happen.
 
