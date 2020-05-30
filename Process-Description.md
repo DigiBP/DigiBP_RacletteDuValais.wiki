@@ -39,7 +39,7 @@ Custom Entities
 
 System Entities
 
-* @sys.geo-city, @sys.given-name, @sys.last-name, @sys.zip-code, @sys.phone-number are used to store the lead's respective data inputs.
+* @sys.geo-city, @sys.given-name, @sys.last-name, @sys.zip-code, @sys.email are used to store the lead's respective data inputs.
 
 ## Dialogflow Intents
 
@@ -54,13 +54,13 @@ This intent guides the lead through a series of questions to understand their re
 
 ### Offer Intent
 
-Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number
+Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
 ![offer_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent.gif)
 
 ### Testdrive Intent
 
-Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number
+Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
 ![testdrive_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent.gif)
 
@@ -111,7 +111,7 @@ The webhook response returns the calculated recommendation from column F for the
 
 ## 3 Test Drive Intent
 
-Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
+Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
 
@@ -139,7 +139,7 @@ The webhook response returns the calculated recommendation from column H for the
 
 ## 4 Offer Inquiry Intent
 
-Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number). 
+Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
 In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. This allows a differentiation of the available dealers for testdrives and offers. 
 
