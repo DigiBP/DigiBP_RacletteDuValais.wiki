@@ -113,7 +113,7 @@ The webhook response returns the calculated recommendation from column F for the
 
 Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
-<https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
 
 In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
 
