@@ -141,6 +141,8 @@ The webhook response returns the calculated recommendation from column H for the
 
 Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offerinq.PNG" width="600">
+
 In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. This allows a differentiation of the available dealers for testdrives and offers. 
 
 Returning the dealer recommendation for the corresponding ID from "Incoming_OfferInquiry":
