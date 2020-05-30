@@ -62,7 +62,7 @@ Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series
 
 Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent.gif" width="300">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent_02.gif" width="400">
 
 # Decision Logic
 
