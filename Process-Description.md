@@ -50,7 +50,7 @@ Greets the lead and inquires the first name. Inquires whether the lead needs ass
 
 This intent guides the lead through a series of questions to understand their requirements for a car purchase. The responses are categorized within the entities. The entity categories are submitted to Google Sheets via Integromat and a webhook including the session ID. Within Google Sheets, the calculation is performed based on the inputs provided by the chatbot and the model suggestion returned through a response webhook. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
 
-![Configuration_Intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configuration_intent.gif)
+![Configuration_Intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configure_intent_02.gif)
 
 ### Offer Intent
 
