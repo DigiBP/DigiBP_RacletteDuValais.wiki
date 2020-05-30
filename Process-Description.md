@@ -50,13 +50,13 @@ Greets the lead and inquires the first name. Inquires whether the lead needs ass
 
 This intent guides the lead through a series of questions to understand their requirements for a car purchase. The responses are categorized within the entities. The entity categories are submitted to Google Sheets via Integromat and a webhook including the session ID. Within Google Sheets, the calculation is performed based on the inputs provided by the chatbot and the model suggestion returned through a response webhook. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
 
-![Configuration_Intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configure_intent_02.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configure_intent_02.gif" width="400">
 
 ### Offer Intent
 
 Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent_02.gif" width="300">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent_02.gif" width="400">
 
 ### Testdrive Intent
 
