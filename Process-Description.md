@@ -56,13 +56,13 @@ This intent guides the lead through a series of questions to understand their re
 
 Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-![offer_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent_02.gif" width="300">
 
 ### Testdrive Intent
 
 Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-![testdrive_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent.gif" width="300">
 
 # Decision Logic
 
