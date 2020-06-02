@@ -161,7 +161,12 @@ After performing a customer's required detail analysis obtained from the chat co
 In order to generate a pdf, we used "Formstack documents." Formstack documents is a pdf generator that allows to create templates, like in our case an offer. We used some syntax to be able to fill in the document in a later use. We connected Formstack with Google Drive, in order to store every single offer we have created.
 
 The following template was defined:
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offerinq.PNG" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20stack%20offer%20creation.png" width="600">
+
+
+After creating the template we connected our offer to Google drive. See the following image:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20Stack%20google%20drive%20connection.png" width="600">
+
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
