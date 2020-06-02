@@ -155,6 +155,14 @@ Webhook response:
 
 The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. Again, the response references back to the lead's first and last name for a more relatable chatbot experience. 
 
+# Create and send offer to a customer
+After performing a customer's required detail analysis obtained from the chat conversation with "Sir-chat-a-lot." We decided to automatize this process by creating a pdf form of the offer in "Formstack Documents," then we created an integromat scenario which helps us to send an email to the customer with the corresponding pfd offering.
+
+In order to generate a pdf, we used "Formstack documents." Formstack documents is a pdf generator that allows to create templates, like in our case an offer. We used some syntax to be able to fill in the document in a later use. We connected Formstack with Google Drive, in order to store every single offer we have created.
+
+The following template was defined:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offerinq.PNG" width="600">
+
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
 To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API is used to store the successful identfied customers.
