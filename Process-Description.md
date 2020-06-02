@@ -39,7 +39,7 @@ Custom Entities
 
 System Entities
 
-* @sys.geo-city, @sys.given-name, @sys.last-name, @sys.zip-code, @sys.phone-number are used to store the lead's respective data inputs.
+* @sys.geo-city, @sys.given-name, @sys.last-name, @sys.zip-code, @sys.email are used to store the lead's respective data inputs.
 
 ## Dialogflow Intents
 
@@ -50,36 +50,114 @@ Greets the lead and inquires the first name. Inquires whether the lead needs ass
 
 This intent guides the lead through a series of questions to understand their requirements for a car purchase. The responses are categorized within the entities. The entity categories are submitted to Google Sheets via Integromat and a webhook including the session ID. Within Google Sheets, the calculation is performed based on the inputs provided by the chatbot and the model suggestion returned through a response webhook. Entities: @Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List
 
-![Configuration_Intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configuration_intent.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/configure_intent_02.gif" width="400">
 
 ### Offer Intent
 
-Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number
+Within the offer inquiry intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-![offer_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offer_intent_02.gif" width="400">
 
 ### Testdrive Intent
 
-Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.phone-number
+Within the test drive inquriy intent, Sir Chat-A-Lot guides the lead through a series of questions to gather contact data. The inputs are used to determine the dealer that is located closest to the lead. The data is again transferred to Google Sheets. A calculation is performed based on the smallest distance between the input coordinates of the lead and the available dealers. The closest dealer is submitted back to the chatbot. Entities are @sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email
 
-![testdrive_intent](https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent.gif)
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/testdrive_intent_02.gif" width="400">
 
 # Decision Logic
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Integromat_chatbot_%23.PNG" width="600">
 
-## 1: Reporting
+The chatbot is connected to Google Sheets through Integromat using webhooks. The router determines the lead's intent and writes the data in to the according sheet. Calculations are performed in Google Sheets and returned to the Chatbot based on the session IDs using webhook responses. Each connection will be described in detail in the following sections. 
 
-This webhook transfers the session ID to the Google Sheets the moment a lead inters their name. This webhook is used purely for reporting purposes. It enables us to analyze how many started chats there were, providing the basis for conclusions such as how many charts are started and how many are concluded with a lead.
+## 1 Started Chats
 
-## 2: Configuration Intent
+This webhook transfers the session ID with a timestamp to the Google Sheet "Incoming_Chat" the moment a lead inters their name. This webhook is used purely for reporting purposes. It provides the basis for conclusions such as to how many charts are started and how many are concluded with a lead or whether there are popular times and dates the chats are started. 
 
-## 3: Test Drive Intent
+## 2 Configuration Intent
 
-## 4: Offer Inquiry Intent
+Filtering through the intent's display name, all configuration inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_Configuration" including a timestamp, session ID and each of the entities' input by the lead (@Purchasing_Motive, @Travel_Type, @Vehicle_Users, @Special_Req, @Engine, @Color_List). The inputs are transferred to the Sheet "ScoringCalc". 
+
+In "ScoringCalc", a calculation is performed based on the lead's responses to determine the optimal vehicle for recommendation. A Vlookup for every model is performed to the sheet "ScoringInput" returning the model's correspondig value for the lead's response in each entity. 
+
+ScoringInput: 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringInput.PNG" width="250">
+
+ScoringCalc:
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ScoringCalc.PNG" width="500">
+
+Calculation example for the Polo Score:
+
+`=VLOOKUP(Incoming_Configuration!C2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!D2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!F2,ScoringInput!A:B,2,FALSE)+VLOOKUP(Incoming_Configuration!G2,ScoringInput!A:B,2,FALSE) + VLOOKUP(Incoming_Configuration!H2,ScoringInput!A:B,2,FALSE)`
+
+Calculation of the model recommendation: 
+
+`=IFERROR (ifs(and(B2>C2 , B2>D2, B2>E2), "Polo", and(C2>B2 , C2>D2, C2>E2), "Golf", and(D2>C2 , D2>C2, D2>E2), "Touareg", and(E2>C2 , E2>C2, E2>D2), "ID.3"), "Golf")`
+
+`IFERROR` serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
+
+Returning the model recommendation for the corresponding ID:
+
+`select F
+where "{{2.session}}" = A`
+
+Webhook response: 
+
+`{"fulfillmentText" : "Thank you for answering the questions. Based on the requirements analysis, I suggest you the model {{Recommendation (F)}}. Would you like a non-binding offer for a brand new, shiny {{2.queryResult.parameters.color}} {{Recommendation (F)}}? Or would you like to test drive the {{Recommendation (F)}}?"}`
+
+The webhook response returns the calculated recommendation from column F for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's preferred color. 
+
+## 3 Test Drive Intent
+
+Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
+
+In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/DealershipsTD.PNG" width="600">
+
+Using latitude and longitude it is possible to calculate the column `Distance` between two locations in meters through the following formula:
+
+`=2 * 6371000 * ASIN(SQRT((SIN(($O$1*(3.14159/180)-J2*(3.14159/180))/2))^2+COS($O$1*(3.14159/180))*COS(J2*(3.14159/180))*SIN(((I2*(3.14159/180)-$N$1*(3.14159/180))/2))^2))`
+
+`N1` and `O1` refer to longitude and latitude of the most recent lead. For example, `N1` is determined by the formula `=VLOOKUP(MAX(Incoming_TestDrive!I:I),Incoming_TestDrive!I:J,2)`. `Rank` ist determined by `=RANK(L2,L:L,true)`. The dealer with rank 1 is closest to the most recent test drive lead's residence. The corresponding dealer is transferred to the sheet "Incoming_TestDrive" in column `H` with the formula `=VLOOKUP(1,DealershipTestDrive!A:E,5,false)`.  
+
+"RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
+
+Returning the dealer recommendation for the corresponding ID from "Incoming_TestDrive":
+
+`select H where "{{2.session}}" = B`
+
+Webhook response:
+
+`{"fulfillmentText" : "Thank you for submitting your contact details, {{2.queryResult.outputContexts[].parameters.givenName.original}}  {{2.queryResult.outputContexts[].parameters.lastname.original}}. You will be shortly contacted by {{RecommendDealer (H)}}."}`
+
+The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's first and last name. 
+
+## 4 Offer Inquiry Intent
+
+Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offerinq.PNG" width="600">
+
+In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. This allows a differentiation of the available dealers for testdrives and offers. 
+
+Returning the dealer recommendation for the corresponding ID from "Incoming_OfferInquiry":
+
+`select H where "{{2.session}}" = B`
+
+Webhook response:
+
+`{"fulfillmentText" : "Thank you for submitting your contact details, {{2.queryResult.outputContexts[].parameters.givenName.original}}  {{2.queryResult.outputContexts[].parameters.lastname.original}}. You will be shortly contacted by {{RecommendDealer (H)}}."}`
+
+The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. Again, the response references back to the lead's first and last name for a more relatable chatbot experience. 
 
 # Face recognition
-Customers need so sign their contract in some way. With this approach, this happens through a website. Like this Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible.
+Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
+To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API is used to store the successful identfied customers.
 
 The identification starts by filling out the form. It includes First name, Last name and the upload of the driver’s license. Those fields are all required. Once finished, with a click on the next button, the data is processed, and the customer is redirected to the contract page on which the actual identification will happen.
 
@@ -98,3 +176,31 @@ When the identification is successful with a certain amount security reached, th
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="700">
 
+# Reporting
+
+We have connected the Google Sheets File to PowerBI to perform various analyses around the process in a dashboard.  
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="800">
+
+Performance Indicators:
+* No. of Chats = Sum of started chats
+* No. of Leads = Sum of test drive inquiries and offer inquiries
+* No. of Face Recognitions = Sum of Face Recognitions with "Success" = "True"
+* Conversion Chat to Lead = No of Leads / No of Chats
+
+Dimensions:
+* Model
+* Geography
+* Date
+* Time
+
+Data model: 
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDataModel.PNG" width="400">
+
+The Dashboard allows us following insights: 
+* Are we on track with our targeted chat to lead conversion?
+* Do we need to adjust the model calculating logic? Are the recommended models plausible in their ratios?
+* Where do our leads come from? Do we need to expand in certain Swiss areas?
+* How do the Leads fluctuate in time? This insight might help us in allocating resources to follow up on the leads.
+* Are there specific hours where chats are started more frequently? This insight might help us in allocating resources to follow up on the leads.
