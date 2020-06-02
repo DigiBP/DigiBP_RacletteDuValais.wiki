@@ -170,9 +170,11 @@ After creating the template we connected our offer to Google drive. See the foll
 
 In integromat the following scenario was created:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Offer%20Scenario.png" width="600">
+
 We created a webhook that allows to obtain an url to connect to our modeler process in camunda. Then we linked the webhook to the same google sheet used for the chat conversation with the chatbot. We  map the google sheet to be able to fill in the form, the google sheet map was defined as follows:
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Google%20sheet%20offer%20mapping.png" width="600">
+
 When filtering the google sheet, we filtered the chat ID to be equal to the variable responseid generated from the chatbot. In that way our search rows become dynamic.
 
 
