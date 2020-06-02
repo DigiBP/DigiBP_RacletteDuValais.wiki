@@ -10,7 +10,7 @@ The AS-IS process described below helped us to identify the processes that can b
 # TO-BE Process
 After identifying the painpoints of the Lead Management process, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20Racclete%20V.22.15.png" alt="TO-BE Process" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20Racclete%20v.1(01.06).png" alt="TO-BE Process" width="600">
 
 # Chatbot Dialog
 Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the lead in the car configuration process. 
@@ -191,6 +191,9 @@ Finally, we used our gmail account to send the email. The following pictures wil
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email2.png" width="600">
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="600">
+
+# Message from Customer
+
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
