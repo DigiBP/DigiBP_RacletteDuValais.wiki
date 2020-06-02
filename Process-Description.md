@@ -179,6 +179,7 @@ When filtering the google sheet, we filtered the chat ID to be equal to the vari
 
 
 Likewise, we used the information contained in the google sheets to fill in the pdf form. We previously connected the pdf form we wanted to use and then start to fill in the dynamically the document. The following image will show you an idea how we fill in the document.
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FormStack%20offer%20mapping.png" width="600">
 
 Then, we used a http that will get the url file from the "Formstack document" to be able to attach the document to the email. Without using the http, would not be possible to get an attached file.
