@@ -163,10 +163,31 @@ In order to generate a pdf, we used "Formstack documents." Formstack documents i
 The following template was defined:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20stack%20offer%20creation.png" width="600">
 
+The Offer prototype includes numerous input fields that provide dynamic features, such that the created offer can be personalized.
 
 After creating the template we connected our offer to Google drive. See the following image:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20Stack%20google%20drive%20connection.png" width="600">
 
+In integromat the following scenario was created:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Offer%20Scenario.png" width="600">
+We created a webhook that allows to obtain an url to connect to our modeler process in camunda. Then we linked the webhook to the same google sheet used for the chat conversation with the chatbot. We  map the google sheet to be able to fill in the form, the google sheet map was defined as follows:
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Google%20sheet%20offer%20mapping.png" width="600">
+When filtering the google sheet, we filtered the chat ID to be equal to the variable responseid generated from the chatbot. In that way our search rows become dynamic.
+
+
+Likewise, we used the information contained in the google sheets to fill in the pdf form. We previously connected the pdf form we wanted to use and then start to fill in the dynamically the document. The following image will show you an idea how we fill in the document.
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FormStack%20offer%20mapping.png" width="600">
+
+Then, we used a http that will get the url file from the "Formstack document" to be able to attach the document to the email. Without using the http, would not be possible to get an attached file.
+
+Finally, we used our gmail account to send the email. The following pictures will show you how we define the parameters to be filled in.
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email1.png" width="600">
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email2.png" width="600">
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="600">
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
