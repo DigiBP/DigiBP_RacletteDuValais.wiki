@@ -18,9 +18,18 @@ In a second step, a To-be process was made. We decided that in order to improve 
 
 In a third step, the development of chatbot was made with dialogflow, we define the intents and agents needed to get a conversational flow with a customer, which hopefully will end in a sale.
 
-In a fourth step, we develop a face recognition, which allows 
+In a fourth step, we develop a face recognition, which allows to the customer to virtually sign the offer via face recognition.
 
 Finally, everything was integrated and tested. A PowerPoint presentation was made in order to provide an overview of the whole project.
+
+# Project Methodology
+The team decided to go for an "Agile" design approach to keeping the process model in the centre of attention. 
+That means that we used this method to engender continuous improvement on the process, flexibility in scope, a team approach, and ultimately a quality product delivered as quickly as possible. 
+Within this method we used the "Scrum" approach  because the planning and implementation of the project happen at the same time.
+
+Here a visualization of the agile structure: 
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Agile%20structure.png" width="600">
+
 
 # Project Timeline
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Raclette%20Timeline.png" alt="AS-IS Process" width="600">
