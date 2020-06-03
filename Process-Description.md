@@ -72,7 +72,7 @@ The chatbot is connected to Google Sheets through Integromat using webhooks. The
 
 ## 1 Started Chats
 
-This webhook transfers the session ID with a timestamp to the Google Sheet "Incoming_Chat" the moment a lead inters their name. This webhook is used purely for reporting purposes. It provides the basis for conclusions such as to how many charts are started and how many are concluded with a lead or whether there are popular times and dates the chats are started. 
+This webhook transfers the session ID with a timestamp to the Google Sheet "Incoming_Chat" the moment a lead enters their name. This webhook is used purely for reporting purposes. It provides the basis for conclusions such as amount of charts started, and how many are concluded with a lead, or whether there are popular times and dates the chats are started. 
 
 ## 2 Configuration Intent
 
@@ -96,7 +96,7 @@ Calculation of the model recommendation:
 
 `=IFERROR (ifs(and(B2>C2 , B2>D2, B2>E2), "Polo", and(C2>B2 , C2>D2, C2>E2), "Golf", and(D2>C2 , D2>C2, D2>E2), "Touareg", and(E2>C2 , E2>C2, E2>D2), "ID.3"), "Golf")`
 
-`IFERROR` serves as a fallback in case there are two models with equal rating, recommending in that case the model Golf as it represents the allround-vehicle of the Volkswagen brand. 
+`IFERROR` serves as a fallback in case there are two models with equal rating, recommending, in that case, the model Golf as it represents the all-round-vehicle of the Volkswagen brand. 
 
 Returning the model recommendation for the corresponding ID:
 
@@ -109,28 +109,28 @@ Webhook response:
 
 The webhook response returns the calculated recommendation from column F for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's preferred color. 
 
-To adjust the decision logic to our process modeler in camunda, we have created a scenario in Integromat that retrieves the recommended model from the conversation betwenn the customer and Sir-Chat-A-lot
+To adjust the decision logic to our process modeler in camunda, we have created a scenario in Integromat that retrieves the recommended model from the conversation between the customer and Sir-Chat-A-lot
 
 The scenario looks like that:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20required%20Analysis.png" width="400">
 
 ## 3 Test Drive Intent
 
-Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
+Filtering through the intent's display name all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/TestDrive.PNG" width="600">
 
-In "Incoming_TestDrive", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData". The sheet "GeoData" contains all values for longitude and latitude as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
+In "Incoming_TestDrive," a calculation is performed based on the lead's ZIP and city to determine the dealer who is closest to the lead's residence and returned in column H, "RecommendDealer." Values for geographical latitude and longitude corresponding to the lead's ZIP and city are retrieved from the sheet "GeoData." The sheet "GeoData" contains all values for longitude and latitude, as provided by the Swiss Bundesamt für Statistik: [Source](https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter). The sheet "DealershipTestDrive" contains all authorized dealers including ZIP and City and their respective longitude and latitude. 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/DealershipsTD.PNG" width="600">
 
-Using latitude and longitude it is possible to calculate the column `Distance` between two locations in meters through the following formula:
+Using latitude and longitude is possible to calculate the column `Distance` between two locations in meters through the following formula:
 
 `=2 * 6371000 * ASIN(SQRT((SIN(($O$1*(3.14159/180)-J2*(3.14159/180))/2))^2+COS($O$1*(3.14159/180))*COS(J2*(3.14159/180))*SIN(((I2*(3.14159/180)-$N$1*(3.14159/180))/2))^2))`
 
-`N1` and `O1` refer to longitude and latitude of the most recent lead. For example, `N1` is determined by the formula `=VLOOKUP(MAX(Incoming_TestDrive!I:I),Incoming_TestDrive!I:J,2)`. `Rank` ist determined by `=RANK(L2,L:L,true)`. The dealer with rank 1 is closest to the most recent test drive lead's residence. The corresponding dealer is transferred to the sheet "Incoming_TestDrive" in column `H` with the formula `=VLOOKUP(1,DealershipTestDrive!A:E,5,false)`.  
+`N1` and `O1` refer to the longitude and latitude of the most recent lead. For example, `N1` is determined by the formula `=VLOOKUP(MAX(Incoming_TestDrive!I: I), Incoming_TestDrive!I: J,2)`. `Rank` ist determined by `=RANK(L2, L:L, true)`. The dealer with rank 1 is closest to the most recent test drive lead's residence. The corresponding dealer is transferred to the sheet "Incoming_TestDrive" in column `H` with the formula `=VLOOKUP(1, DealershipTestDrive!A: E,5, false)`.  
 
-"RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
+"RecommendDealer" is always calculated for the most recent lead due to the nature of the calculation, which requires a ranking input table. To display the RecommendDealer for every lead, there would need to be a table for each inquiry. In DAX, this operation could be performed by defining a variable using `SUMMARIZE` to generate an input table, including the ranking calculation for each row. However, Google Sheets does not offer this functionality. 
 
 Returning the dealer recommendation for the corresponding ID from "Incoming_TestDrive":
 
@@ -144,11 +144,11 @@ The webhook response returns the calculated recommendation from column H for the
 
 ## 4 Offer Inquiry Intent
 
-Filtering through the intent's display name, all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
+Filtering through the intent's display name all offer inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_OfferInquiry" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/offerinq.PNG" width="600">
 
-In "Incoming_OfferInquiry", a calculation is performed based on the lead's ZIP and city to determine the dealer which is closest to the lead's residence and returned in column H, "RecommendDealer". The calculation functions analogue to the "Test Drive Intent". The only difference is that instead of "DealershipTestDrive", "DealershipOffer" is used as an input to calculate the closest dealer. This allows a differentiation of the available dealers for testdrives and offers. 
+In "Incoming_OfferInquiry," a calculation is performed based on the lead's ZIP and city to determine the dealer who is closest to the lead's residence and returned in column H, "RecommendDealer." The calculation functions are analog to the "Test Drive Intent." The only difference is that instead of "DealershipTestDrive," "DealershipOffer" is used as an input to calculate the closest dealer. This allows the differentiation of the available dealers for test-drives and offers. 
 
 Returning the dealer recommendation for the corresponding ID from "Incoming_OfferInquiry":
 
@@ -161,35 +161,35 @@ Webhook response:
 The webhook response returns the calculated recommendation from column H for the corresponding session ID to the chatbot. Again, the response references back to the lead's first and last name for a more relatable chatbot experience. 
 
 # Create and send offer to a customer
-After performing a customer's required detail analysis obtained from the chat conversation with "Sir-chat-a-lot." We decided to automatize this process by creating a pdf form of the offer in "Formstack Documents," then we created an integromat scenario which helps us to send an email to the customer with the corresponding pfd offering.
+After performing a customer's required detailed analysis obtained from the chat conversation with "Sir-chat-a-lot." We decided to automatize this process by creating a pdf form of the offer in "Formstack Documents," then, we created an Integromat scenario, which helps us to send an email to the customer with the corresponding pfd offering.
 
-In order to generate a pdf, we used "Formstack documents." Formstack documents is a pdf generator that allows to create templates, like in our case an offer. We used some syntax to be able to fill in the document in a later use. We connected Formstack with Google Drive, in order to store every single offer we have created.
+In order to generate a pdf, we used "Formstack documents." "Formstack documents" is a pdf generator that allows us to create templates, like in our case, an offer. We used some syntax to be able to fill in the document in later use. We connected Formstack with Google Drive in order to store every single offer we have created.
 
 The following template was defined:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20stack%20offer%20creation.png" width="600">
 
 The Offer prototype includes numerous input fields that provide dynamic features, such that the created offer can be personalized.
 
-After creating the template we connected our offer to Google drive. See the following image:
+After creating the template, we connected our offer to Google drive. See the following image:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Form%20Stack%20google%20drive%20connection.png" width="600">
 
 In integromat the following scenario was created:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Offer%20Scenario.png" width="600">
 
-We created a webhook that allows to obtain an url to connect to our modeler process in camunda. Then we linked the webhook to the same google sheet used for the chat conversation with the chatbot. We  map the google sheet to be able to fill in the form, the google sheet map was defined as follows:
+We created a webhook that allows us to obtain an URL to connect to our modeler process in camunda. Then we linked the webhook to the same google sheet used for the chat conversation with the chatbot. We map the google sheet to be able to fill in the form. The google sheet map was defined as follows:
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Google%20sheet%20offer%20mapping.png" width="400">
 
-When filtering the google sheet, we filtered the chat ID to be equal to the variable responseid generated from the chatbot. In that way our search rows become dynamic.
+When filtering the google sheet, we filtered the chat ID to be equal to the variable responseId generated from the chatbot. In that way, our search rows become dynamic.
 
 
-Likewise, we used the information contained in the google sheets to fill in the pdf form. We previously connected the pdf form we wanted to use and then start to fill in the dynamically the document. The following image will show you an idea how we fill in the document.
+Likewise, we used the information contained in the google sheets to fill in the pdf form. We previously connected the pdf form we wanted to use and then start to fill in the dynamical document. The following image will show you an idea of how we fill in the document.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FormStack%20offer%20mapping.png" width="400">
 
-Then, we used a http that will get the url file from the "Formstack document" to be able to attach the document to the email. Without using the http, would not be possible to get an attached file.
+Then, we used an HTTP that will get the URL file from the "Formstack document" to be able to attach the document to the email. Without using the HTTP, it would not be possible to get an attached file.
 
-Finally, we used our gmail account to send the email. The following pictures will show you how we define the parameters to be filled in.
+Finally, we used our Gmail account to send the email. The following pictures will show you how we define the parameters to be filled in.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email1.png" width="400">
 
@@ -198,9 +198,9 @@ Finally, we used our gmail account to send the email. The following pictures wil
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="400">
 
 # Message from Customer
-Since we have send a message to the customer with the proposed offer. We are expecting an answer back to get either a confirmation of acceptance, requesting a second offer, or not wanting an offer any longer. If the answer from the customer cannot properly parse, a sales agent must manually check the email response from the customer in order to follow the verification of the offer trough the face recognition system we created (see next section).
+Since we have sent a message to the customer with the proposed offer, we are expecting an answer back to get either a confirmation of acceptance, requesting a second offer, or not wanting an offer any longer. If the answer from the customer cannot properly parse, a sales agent must manually check the email response from the customer in order to follow the verification of the offer trough the face recognition system we created (see next section).
 
-Therefore, we simulated 3 possible outcomes of the emails. 
+Therefore, we simulated three possible outcomes of the emails. 
 
 **If the customer accepts the offer, the following email was created:**
 "Dear {$Employee},
@@ -212,10 +212,10 @@ Best regards,
 
 {FirstName} {LastName}"
 
-**If the customer do not accept the offer, the following email was created:**
+**If the customer does not accept the offer, the following email was created:**
 Dear {$Employee},
 
-Thank you for your email. I am sorry but I do not accept your offer. Could you please send me a second offer? Thank you.
+Thank you for your email. I am sorry, but I do not accept your offer. Could you please send me a second offer? Thank you.
 
 I am looking forward to hearing from you.
 
@@ -224,17 +224,17 @@ Best regards,
 {FirstName} {LastName}
 
 
-**If the customer do not wans a new the offer, the following email was created:**
+**If the customer does not want a new the offer, the following email was created:**
 Dear {$Employee},
 
-Thank you for your email. Since this is the second email with your offerings and I am still unsure about this decision. I would kindly ask you not to send me a new offer. Thank you.
+Thank you for your email. Since this is the second email with your offerings, and I am still unsure about this decision. I would kindly ask you not to send me a new offer. Thank you.
 
 Best regards,
 
 {FirstName} {LastName}
 
 
-This templates are necessary to parse the answer of the customer in Integromat. We created a webhook that is linked with the email we create to send the offer.
+These templates are necessary to parse the answer of the customer in Integromat. We created a webhook that is linked with the email we create to send the offer.
 
 The following picture, shows our scenario from Integromat:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="400">
@@ -249,7 +249,7 @@ Here are the text parsers we used to parse the emails:
 **Not new offer Parser:**
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="400">
 
-Finally, we created three different http requests, that sends the information to our process in camunda to follow the decision of the customer.
+Finally, we created three different HTTP requests that send the information to our process in camunda to follow the decision of the customer.
 
 Here is one example of the http request:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.png" width="400">
@@ -258,23 +258,23 @@ Here is one example of the http request:
 
 
 # Face recognition
-Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
-To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API is used to store the successful identfied customers.
+Customers need to sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contracts fully digitally. The identification is through the face-API javascript library. That means that the identification is conducted directly in the client. Although it is impressive that it is possible to make this identification on the client-side, in reality, this would not be done, of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
+To keep the project concise, the same google spreadsheet is used for storing the identification data like the chatbot data. To achieve this, the Google Spreadsheet API is used to store successfully identified customers.
 
-The identification starts by filling out the form. It includes First name, Last name and the upload of the driver’s license. Those fields are all required. Once finished, with a click on the next button, the data is processed, and the customer is redirected to the contract page on which the actual identification will happen.
+The identification starts by filling out the form. It includes First name, Last name, and the upload of the driver’s license. Those fields are all required. Once finished, with a click on the Next button, the data is processed, and the customer is redirected to the contract page on which the actual identification will happen.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AuthPage.png" width="700">
 
 ***
 
-The customer needs to activate his or her camera so that website can start the identification. Once activated, the camera images is showed on the screen. On the example image here, the black part would show the webcam video. The customer is informed, to look directly to the camera and click then on “sign now”. In the background this creates a picture for the identification. 
+The customer needs to activate his or her camera so that website can start the identification. Once activated, the camera images are showed on the screen. On the example image here, the black part would show the webcam video. The customer is informed, to look directly to the camera and click then on “sign now”. In the background, this creates a picture for the identification. 
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/IdentificationPage.png" width="700">
 
 
 ***
 
-When the identification is successful with a certain amount security reached, the customer will be redirected to success page and the clerk can deliver the car. If that not the case, the customer is informed that the process was not successful, and the website proposes to try it again.
+When the identification is successful with a certain amount of security reached, the customer will be redirected to the success page, and the clerk can deliver the car. If that not the case, the customer is informed that the process was not successful, and the website proposes to try it again.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="700">
 
@@ -287,7 +287,7 @@ We have connected the Google Sheets File to PowerBI to perform various analyses 
 Performance Indicators:
 * No. of Chats = Sum of started chats
 * No. of Leads = Sum of test drive inquiries and offer inquiries
-* No. of Face Recognitions = Sum of Face Recognitions with "Success" = "True"
+* No. of Face Recognitions = Sum of Face Recognitions with “Success” = “True”
 * Conversion Chat to Lead = No of Leads / No of Chats
 
 Dimensions:
@@ -300,9 +300,9 @@ Data model:
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDataModel.PNG" width="400">
 
-The Dashboard allows us following insights: 
+The Dashboard allows us the following insights: 
 * Are we on track with our targeted chat to lead conversion?
-* Do we need to adjust the model calculating logic? Are the recommended models plausible in their ratios?
+* Do we need to adjust the calculating model logic? Are the recommended models plausible in their ratios?
 * Where do our leads come from? Do we need to expand in certain Swiss areas?
 * How do the Leads fluctuate in time? This insight might help us in allocating resources to follow up on the leads.
 * Are there specific hours where chats are started more frequently? This insight might help us in allocating resources to follow up on the leads.
