@@ -4,11 +4,11 @@ Here a comparasion between both customer journey's. The one as we received befor
 
 **AS-IS Customer journey**
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20AS-IS%20Journey.png" alt="AS-IS Process" width="400">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20AS-IS%20Journey.png" alt="AS-IS Process" width="600">
 
 **To-Be Customer journey**
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20to%20be%20Journey.png" alt="AS-IS Process" width="400">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20to%20be%20Journey.png" alt="AS-IS Process" width="600">
 
 By comparing both journeys, we can conclude that there is a significant improvement in the customer journey's path. That leads to a increase in the "leads" rate and, therefore, and increase in sales.
 
