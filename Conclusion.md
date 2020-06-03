@@ -1,14 +1,13 @@
-The tools and software used were:
+Finally, we have came to the following conclusion:
 
-| Tool / Software  | Description |
-| ------------- | ------------------ |
-| Camunda Modeler | We used Camunda Modeler to create our BPMN models. The modeler is based on (http://bpmn.io/).  |
-| GitHub| We used Github as a collaboration tool for the versioning of the models, and follow up to the project kanban. |
-| Visual Studio Code | We used to update the versions of our processes as well as the manage of our Wiki. |
-| Heroku | We used Heroku platform to deploy our processes of Camunda in the cloud. |
-| Integromat | We used Integromat as tool for automating manual processes, it is user friendly and easy to use, It's capable of connecting apps, transfer and transform data. |
-| DialogFlow | We used Dialogflow platform to build our conversational application (SirChatalot). |
-|Gmail | We used Gmail to be able to create our chatbot.
-|Google Drive & Google Spreadsheet | Google Drive and Google Spreadsheet were used to store all the information from the chatbot. |
-| MsTeams | We used Teams as communication mean with our supervisor, we also held our lectures there, due to the unexpected situation of the COVID-19. |
-| Whatsapp | In order to ensure proper communication, we used Whatsapp to keep communication within the team.  |
+Here a comparasion between both customer journey's. The one as we received before starting the project and the one after finalizing the project.
+
+**AS-IS Customer journey**
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20AS-IS%20Journey.png" alt="AS-IS Process" width="400">
+
+**To-Be Customer journey**
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20to%20be%20Journey.png" alt="AS-IS Process" width="400">
+
+By comparing both journeys, we can conclude that there is a significant improvement in the customer journey's path. That leads to a increase in the "leads" rate and, therefore, and increase in sales.
+
+We expect that the leads increases in more than 50% based on the reports generated with the powerBI tool.
