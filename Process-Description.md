@@ -109,6 +109,11 @@ Webhook response:
 
 The webhook response returns the calculated recommendation from column F for the corresponding session ID to the chatbot. For a more authentic dialog experience, the response further references back to the lead's preferred color. 
 
+To adjust the decision logic to our process modeler in camunda, we have created a scenario in Integromat that retrieves the recommended model from the conversation betwenn the customer and Sir-Chat-A-lot
+
+The scenario looks like that:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Customer%20required%20Analysis.png" width="400">
+
 ## 3 Test Drive Intent
 
 Filtering through the intent's display name, all test drive inquiry inputs provided by the lead are transferred through this webhook and written into the Google Sheet "Incoming_TestDrive" including a timestamp, session ID and each of the entities' input by the lead (@sys.last-name, @sys.zip-code, @sys.geo-city, @sys.email). 
