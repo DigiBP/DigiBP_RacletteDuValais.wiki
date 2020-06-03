@@ -237,6 +237,7 @@ Best regards,
 These templates are necessary to parse the answer of the customer in Integromat. We created a webhook that is linked with the email we create to send the offer.
 
 The following picture, shows our scenario from Integromat:
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="400">
 
 Here are the text parsers we used to parse the emails:
@@ -255,6 +256,7 @@ Here are the text parsers we used to parse the emails:
 Finally, we created three different HTTP requests that send the information to our process in camunda to follow the decision of the customer.
 
 Here is one example of the http request:
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.png" width="400">
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.2.png" width="400">
