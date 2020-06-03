@@ -193,6 +193,56 @@ Finally, we used our gmail account to send the email. The following pictures wil
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="600">
 
 # Message from Customer
+Since we have send a message to the customer with the proposed offer. We are expecting an answer back to get either a confirmation of acceptance, requesting a second offer, or not wanting an offer any longer. If the answer from the customer cannot properly parse, a sales agent must manually check the email response from the customer in order to follow the verification of the offer trough the face recognition system we created (see next section).
+
+Therefore, we simulated 3 possible outcomes of the emails. 
+
+**If the customer accepts the offer, the following email was created:**
+"Dear {$Employee},
+
+Thank you for your email. I accepted your offer by signing it through the link you provide me.
+I am looking forward to hearing from you.
+
+Best regards,
+
+{FirstName} {LastName}"
+
+**If the customer do not accept the offer, the following email was created:**
+Dear {$Employee},
+
+Thank you for your email. I am sorry but I do not accept your offer. Could you please send me a second offer? Thank you.
+
+I am looking forward to hearing from you.
+
+Best regards,
+
+{FirstName} {LastName}
+
+
+**If the customer do not wans a new the offer, the following email was created:**
+Dear {$Employee},
+
+Thank you for your email. Since this is the second email with your offerings and I am still unsure about this decision. I would kindly ask you not to send me a new offer. Thank you.
+
+Best regards,
+
+{FirstName} {LastName}
+
+
+This templates are necessary to parse the answer of the customer in Integromat. We created a webhook that is linked with the email we create to send the offer.
+
+The following picture, shows our scenario from Integromat:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="600">
+
+Here are the text parsers we used to parse the emails:
+**Accepted Parser:**
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response.png" width="600">
+
+**Not Accepted Parser:**
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20Accepted%20parser.png" width="600">
+
+**Not new offer Parser:**
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="600">
 
 
 # Face recognition
