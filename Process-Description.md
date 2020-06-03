@@ -4,13 +4,17 @@ The following chapter describes the different processes needed in the Lead Manag
 We started modeling the AS-IS process to get a deeper understanding of the main challenges along the process following clients' needs.
 The AS-IS process described below helped us to identify the processes that can be improved and automatized.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AS-IS%20Process%20V.2.png" alt="AS-IS Process" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AS-IS%20Process%20V.2.png" alt="AS-IS Process" width="800">
 
 
 # TO-BE Process
-After identifying the Lead Management process's pain points, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
+After identifying the Lead Management process's pain points, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. The process can be started from the "Car Advise" Website:
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20Racclete%20v.1(01.06).png" alt="TO-BE Process" width="600">
+https://virabile.myhostpoint.ch/
+
+Below the to-be process.
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FinalToBe.png" alt="TO-BE Process" width="800">
 
 # Chatbot Dialog
 Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive, and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the leads in the car configuration process. 
