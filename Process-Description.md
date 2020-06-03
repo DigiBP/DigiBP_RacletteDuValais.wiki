@@ -241,12 +241,15 @@ The following picture, shows our scenario from Integromat:
 
 Here are the text parsers we used to parse the emails:
 **Accepted Parser:**
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response.png" width="400">
 
 **Not Accepted Parser:**
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20Accepted%20parser.png" width="400">
 
 **Not new offer Parser:**
+
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="400">
 
 Finally, we created three different HTTP requests that send the information to our process in camunda to follow the decision of the customer.
