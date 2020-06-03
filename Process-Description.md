@@ -173,24 +173,24 @@ In integromat the following scenario was created:
 
 We created a webhook that allows to obtain an url to connect to our modeler process in camunda. Then we linked the webhook to the same google sheet used for the chat conversation with the chatbot. We  map the google sheet to be able to fill in the form, the google sheet map was defined as follows:
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Google%20sheet%20offer%20mapping.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Google%20sheet%20offer%20mapping.png" width="400">
 
 When filtering the google sheet, we filtered the chat ID to be equal to the variable responseid generated from the chatbot. In that way our search rows become dynamic.
 
 
 Likewise, we used the information contained in the google sheets to fill in the pdf form. We previously connected the pdf form we wanted to use and then start to fill in the dynamically the document. The following image will show you an idea how we fill in the document.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FormStack%20offer%20mapping.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/FormStack%20offer%20mapping.png" width="400">
 
 Then, we used a http that will get the url file from the "Formstack document" to be able to attach the document to the email. Without using the http, would not be possible to get an attached file.
 
 Finally, we used our gmail account to send the email. The following pictures will show you how we define the parameters to be filled in.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email1.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email1.png" width="400">
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email2.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email2.png" width="400">
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email3.png" width="400">
 
 # Message from Customer
 Since we have send a message to the customer with the proposed offer. We are expecting an answer back to get either a confirmation of acceptance, requesting a second offer, or not wanting an offer any longer. If the answer from the customer cannot properly parse, a sales agent must manually check the email response from the customer in order to follow the verification of the offer trough the face recognition system we created (see next section).
@@ -232,24 +232,24 @@ Best regards,
 This templates are necessary to parse the answer of the customer in Integromat. We created a webhook that is linked with the email we create to send the offer.
 
 The following picture, shows our scenario from Integromat:
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="400">
 
 Here are the text parsers we used to parse the emails:
 **Accepted Parser:**
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response.png" width="400">
 
 **Not Accepted Parser:**
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20Accepted%20parser.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20Accepted%20parser.png" width="400">
 
 **Not new offer Parser:**
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="400">
 
 Finally, we created three different http requests, that sends the information to our process in camunda to follow the decision of the customer.
 
 Here is one example of the http request:
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.png" width="400">
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.2.png" width="600">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.2.png" width="400">
 
 
 # Face recognition
