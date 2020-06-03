@@ -1,39 +1,39 @@
-The following chapter describes the different processes needed in the Lead Management, starting with the As-Is process, the To-be Process, the chatbot dialog, its decision logic and finalizing with the Face recognition.
+The following chapter describes the different processes needed in the Lead Management, starting with the As-Is process, the To-be Process, the chatbot dialog, its decision logic, and finalizing with the Face recognition.
 
 # AS-IS Process:
-We started modeling the AS-IS process to get a deeper understanding of the main challenges along the process in accordance with clients' needs.
+We started modeling the AS-IS process to get a deeper understanding of the main challenges along the process following clients' needs.
 The AS-IS process described below helped us to identify the processes that can be improved and automatized.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/AS-IS%20Process%20V.2.png" alt="AS-IS Process" width="600">
 
 
 # TO-BE Process
-After identifying the painpoints of the Lead Management process, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
+After identifying the Lead Management process's pain points, an improved (to-be) process is developed. The goal is to minimize the effort for the leads and reducing non-necessary steps through automatization of some tasks. For instance, the inclusion of a chatbot to determine the lead's requirements and the possibility to use face recognition to sign a contract. Below the to-be process.
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/To%20be%20Process%20Racclete%20v.1(01.06).png" alt="TO-BE Process" width="600">
 
 # Chatbot Dialog
-Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the lead in the car configuration process. 
+Since we wanted to adjust our AS-IS process, we use Dialogflow as a tool to create a chatbot. Dialogflow allows us to capture information in a user-friendly, intuitive, and natural conversation. We will simulate a human-computer interaction with natural language conversation to help the leads in the car configuration process. 
 
-Our goal is to improve the extisting process by making it more enjoyable, intuitive and faster. The improvements should lead to a higher conversion rate of marketing leads to sales qualified leads.
+Our goal is to improve the existing process by making it more enjoyable, intuitive, and faster. The improvements should lead to a higher conversion rate of marketing leads to sales qualified leads.
 
-When accessing the website from "Volkswagen" the customer has the possibility to use the chatbot to identify the car model based on an automated requirements analysis. Once landing in the main page of "VW" the ChatBot will pop up and guide the customer through a series of key questions in order to configure the car or ask for a test drive. At the end of the conversation, the chatbot will ask the customer to confirm the configuration or test drive inquiry, and it will ask whether the customer is willing to use face recognition when signing the contract.
+When accessing the website from "Volkswagen," the customer can use chatbots to identify the car model based on an automated requirements analysis. Once landing on the main page of "VW," the ChatBot will pop up and guide the customer through a series of crucial questions to configure the car or ask for a test drive. At the end of the conversation, the chatbot will ask the customer to confirm the configuration or test-drive inquiry. It will ask whether the customer is willing to use face recognition when signing the contract.
 
-The data collected will be then sent to the car dealer closest to the lead's address. The dealership's sales agents will use the information as a basis for a more detailed customer requirements analysis to consult the lead in finding the best car model type, add-ons, accessories etc.
+The data collected will then be sent to the car dealer closest to the lead's address. The dealership's sales agents will use the information as a basis for more detailed customer requirements analysis to consult the lead in finding the best car model type, add-ons, accessories, etc.
 
-In order to get to help on how to use "Dialogflow", please [click here](https://dialogflow.com/docs)
+In order to get to help on how to use "Dialogflow," please [click here](https://dialogflow.com/docs)
 
 ## Dialogflow Entities
 
-To capture and usefully categorize the lead's preferences and data, several custom and system entities are used in dialogflow. 
+To capture and usefully categorize the lead's preferences and data, several custom and system entities are used in Dialogflow. 
 
 Custom Entities
 
-* @Color_List is used to capture the Lead's color preference of the car. It includes most commonly used colors as found in https://simple.wikipedia.org/wiki/Colour
-* @Engine contains the three most common engine types gasoline, diesel and eletric as well as several corresponding synonyms.
-* @Purchasing_Motive contains a list of potential main reasons for purchasing a car. The values correspond to AMAG's CRM system of the same step in the sales process.  
-* @Special_Req contains two questions regarding special requirements of the customer. The values correspond to AMAG's CRM system of the same step in the sales process. 
-* @Travel_Type contains a list of the various travelling situations, such as "City", "Highway" or "Offroad" which might significantly impact the decision for a specific model. It further includes various synonyms. The values correspond to AMAG's CRM system of the same step in the sales process. 
+* @Color_List is used to capture the lead's color preference of the car. It includes most commonly used colors as found in https://simple.wikipedia.org/wiki/Colour
+* @Engine contains the three most common engine types gasoline, diesel and electric, and several corresponding synonyms.
+* @Purchasing_Motive contains a list of main potential reasons for purchasing a car. The values correspond to AMAG's CRM system of the same step in the sales process.  
+* @Special_Req contains two questions regarding the unique requirements of the customer. The values correspond to AMAG's CRM system of the same step in the sales process. 
+* @Travel_Type contains a list of the various traveling situations, such as "City," "Highway" or "Offroad" which might significantly impact the decision for a specific model. It further includes various synonyms. The values correspond to AMAG's CRM system of the same step in the sales process. 
 * @User_RequestType contains the two possible types of requests/inquiries the lead may have: Offer or Test drive. It also includes various synonyms to enable a natural conversation with the chatbot. 
 * @Vehicle_Users contains four categories indicating how many people will be transported with the car. The values correspond to AMAG's CRM system of the same step in the sales process. 
 
