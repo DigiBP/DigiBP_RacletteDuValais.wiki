@@ -244,6 +244,13 @@ Here are the text parsers we used to parse the emails:
 **Not new offer Parser:**
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Not%20new%20offer%20parser.png" width="600">
 
+Finally, we created three different http requests, that sends the information to our process in camunda to follow the decision of the customer.
+
+Here is one example of the http request:
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.png" width="600">
+
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response%20http%20request%201.2.png" width="600">
+
 
 # Face recognition
 Customers need so sign their contract in some way. With this approach, this happens through a website. Like this, Customers can sign their contract fully digitally. The identification is through the face-api javascript library. That means that the identification is conducted directly in the client. Although it is impressive, that it is possible to do this identification on the client side, in reality, this would not be done of course, as a secure identification would not be possible. The rest of the demonstration is developed in HTML, CSS with the Bootstrap Framework and PHP. 
