@@ -203,6 +203,7 @@ Since we have sent a message to the customer with the proposed offer, we are exp
 Therefore, we simulated three possible outcomes of the emails. 
 
 **If the customer accepts the offer, the following email was created:**
+
 "Dear {$Employee},
 
 Thank you for your email. I accepted your offer by signing it through the link you provide me.
@@ -213,6 +214,7 @@ Best regards,
 {FirstName} {LastName}"
 
 **If the customer does not accept the offer, the following email was created:**
+
 Dear {$Employee},
 
 Thank you for your email. I am sorry, but I do not accept your offer. Could you please send me a second offer? Thank you.
@@ -225,6 +227,7 @@ Best regards,
 
 
 **If the customer does not want a new the offer, the following email was created:**
+
 Dear {$Employee},
 
 Thank you for your email. Since this is the second email with your offerings, and I am still unsure about this decision. I would kindly ask you not to send me a new offer. Thank you.
@@ -241,6 +244,7 @@ The following picture, shows our scenario from Integromat:
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Accepted%20Parser.png" width="400">
 
 Here are the text parsers we used to parse the emails:
+
 **Accepted Parser:**
 
 <img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/Email%20response.png" width="400">
@@ -274,20 +278,20 @@ The identification starts by filling out the form. It includes First name, Last 
 
 The customer needs to activate his or her camera so that website can start the identification. Once activated, the camera images are showed on the screen. On the example image here, the black part would show the webcam video. The customer is informed, to look directly to the camera and click then on “sign now”. In the background, this creates a picture for the identification. 
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/IdentificationPage.png" width="700">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/IdentificationPage.png" width="600">
 
 
 ***
 
 When the identification is successful with a certain amount of security reached, the customer will be redirected to the success page, and the clerk can deliver the car. If that not the case, the customer is informed that the process was not successful, and the website proposes to try it again.
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="700">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/SuccessPage.png" width="600">
 
 # Reporting
 
 We have connected the Google Sheets File to PowerBI to perform various analyses around the process in a dashboard.  
 
-<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="800">
+<img src="https://github.com/DigiBP/DigiBP_RacletteDuValais/blob/master/Images/ReportingDashboard.PNG" width="600">
 
 Performance Indicators:
 * No. of Chats = Sum of started chats
